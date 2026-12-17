@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Petrol Price Map Australia — Live Fuel Prices WA & QLD</title>
+<meta name="description" content="AutoBrain's Petrol Price Map shows live fuel prices for WA and QLD via official and partner feeds. NSW, ACT and VIC coming soon. Servo Spy price watch included.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AutoBrain">
+<meta property="og:title" content="Petrol Price Map Australia — Live Fuel Prices WA & QLD">
+<meta property="og:description" content="See live petrol and diesel prices near you. WA via FuelWatch, QLD via fuelpricesqld. NSW, ACT, VIC coming. Servo Spy watches your favourite servos.">
+<meta property="og:url" content="https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html">
+<meta property="og:image" content="https://autobrainservice.app/assets/blog/og/petrol-price-map.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:modified_time" content="2026-12-17">
+<meta property="article:author" content="https://autobrainservice.app/about.html#nathan">
+<meta property="article:section" content="Features">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Petrol Price Map Australia — Live Fuel Prices">
+<meta name="twitter:description" content="WA and QLD live fuel prices mapped. NSW, ACT, VIC coming. Servo Spy price alerts. Paid feature on Enthusiast & Garage plans.">
+<meta name="twitter:image" content="https://autobrainservice.app/assets/blog/og/petrol-price-map.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "inLanguage": "en-AU",
+      "headline": "Petrol Price Map Australia — Live Fuel Prices for WA & QLD",
+      "articleSection": "Features",
+      "description": "AutoBrain's Petrol Price Map shows live fuel prices for WA and QLD via official and partner feeds. NSW, ACT and VIC coming soon. Servo Spy price watch included on paid plans.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://autobrainservice.app/#nathan",
+        "name": "Nathan",
+        "jobTitle": "IT professional and car enthusiast",
+        "url": "https://autobrainservice.app/about.html#nathan",
+        "worksFor": { "@type": "Organization", "name": "AutoBrain", "@id": "https://autobrainservice.app/#org" },
+        "sameAs": "https://www.linkedin.com/in/nathanmartina"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AutoBrain",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://autobrainservice.app/assets/logo.png"
+        }
+      },
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "mainEntityOfPage": "https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html",
+      "image": "https://autobrainservice.app/assets/blog/og/petrol-price-map.png",
+      "keywords": [
+        "fuel prices Australia",
+        "petrol price map",
+        "live fuel prices WA QLD",
+        "Servo Spy",
+        "AutoBrain features",
+        "fuel price comparison Australia"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://autobrainservice.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://autobrainservice.app/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Petrol Price Map Australia",
+          "item": "https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which Australian states have live fuel prices in AutoBrain?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Western Australia (via FuelWatch official government feed) and Queensland (via fuelpricesqld partner feed) are live now. NSW, ACT and Victoria are coming as partner-feed keys are issued." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the Petrol Price Map free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No — it's a paid data feature included with AutoBrain's Enthusiast ($5.90/month or $59/year) and Garage ($11.90/month or $119/year) hosted plans. The free tier does not include live fuel prices." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can self-hosters use the Petrol Price Map?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Self-hosted AutoBrain includes the Petrol Price Map code path. You supply your own fuel-price data API key (an X-API-Key-style key for your chosen provider) in your environment. Without a key, the feature returns a clean 'provider not configured' message while every other AutoBrain feature keeps working." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is Servo Spy?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Servo Spy lets you star your favourite servos, pick the fuel types you run, and set a custom % move threshold. It tracks each station's price versus the previous day and notifies you the moment it rises or drops past your threshold — reusing AutoBrain's existing notification settings (up/down arrows and colours)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Petrol Price Map work in the app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The data feeds are live for WA and QLD, but the in-app home screen tile is temporarily unavailable while discoverability work finishes. Access is currently via direct link or support request until the next app release restores the home screen shortcut." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="en-AU" href="https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html">
+<link rel="alternate" hreflang="x-default" href="https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="../index.html" class="brand u-inherit" aria-label="AutoBrain home">
+      <img src="../assets/logo.png" alt="AutoBrain logo" width="38" height="38">
+      <span><span class="a">Auto</span><span class="b">Brain</span></span>
+    </a>
+        <ul>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../selfhost.html">Self-Host</a></li>
+      <li><a href="../hosted.html">Plans</a></li>
+      <li><a href="../car-clubs.html">Car Clubs</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li class="nav-more">
+        <button class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false">More &#9662;</button>
+        <ul class="more-menu">
+          <li><a href="../car-diagnostics.html">Diagnostics Guide</a></li>
+          <li><a href="../ha-coming-soon.html">HA Integration</a></li>
+          <li><a href="../changelog.html">Changelog</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../ai-data.html">AI & your data</a></li>
+        </ul>
+      </li>
+      <li><a class="cta nav-cta" href="https://demo.autobrainservice.app">Live Demo</a></li>
+      <li class="nav-theme"><button class="theme-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle light/dark theme">🌙</button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<section class="page">
+  <div class="container">
+    <a class="back-link" href="../blog.html">← Back to blog</a>
+    <article class="article">
+      <h1 class="u-post-title">Petrol Price Map Australia — <span class="b">Live Fuel Prices for WA & QLD</span></h1>
+      <p class="meta">AutoBrain Team · 17 December 2026 · Features · 6 min read</p>
+      <p class="lead">See live petrol and diesel prices near you — mapped and sortable by distance and price. WA via official FuelWatch feed, QLD via fuelpricesqld partner feed. NSW, ACT and VIC coming as partner keys are issued. Servo Spy watches your favourite servos and alerts when prices move.</p>
+
+      <h2>Why a petrol price map?</h2>
+      <p>Fuel is the biggest running cost for most Australian drivers — and prices can vary 20–30 cents per litre between servos on the same road. Over a year, that's hundreds of dollars. AutoBrain's Petrol Price Map puts live, official fuel prices on a map so you can see the cheapest fill-up before you leave home.</p>
+      <p>It's not a crowdsourced guess. The data comes from WA FuelWatch (the official government feed) and the QLD fuelpricesqld partner feed — accurate, current, and legally required to be updated by the stations themselves.</p>
+
+      <h2>Where it's live</h2>
+      <p>Two states are live today, with three more in the pipeline:</p>
+      <div class="grid">
+        <div class="card">
+          <h3>WA <span class="status-pill status-live">Live</span></h3>
+          <p>Official government FuelWatch feed (DEMIRS). Comprehensive coverage of metro and regional stations.</p>
+        </div>
+        <div class="card">
+          <h3>QLD <span class="status-pill status-live">Live</span></h3>
+          <p>fuelpricesqld partner feed covering major brands (BP, Shell, Caltex, 7-Eleven, United, Puma, and independents) across Queensland.</p>
+        </div>
+        <div class="card">
+          <h3>NSW <span class="status-pill status-soon">Coming soon</span></h3>
+          <p>Partner-feed key pending. Major networks: BP, Shell, Caltex, 7-Eleven, United, Metro, independents.</p>
+        </div>
+        <div class="card">
+          <h3>ACT <span class="status-pill status-soon">Coming soon</span></h3>
+          <p>Partner-feed key pending. Networks: BP, Shell, Caltex, 7-Eleven, United, Woolworths, independents.</p>
+        </div>
+        <div class="card">
+          <h3>VIC <span class="status-pill status-soon">Coming soon</span></h3>
+          <p>Via Servo Saver partner feed — key pending. Networks: BP, Shell, Caltex, 7-Eleven, United, Woolworths, Coles Express, independents.</p>
+        </div>
+      </div>
+
+      <h2>SA, TAS, NT — the gap</h2>
+      <p>South Australia, Tasmania and the Northern Territory don't have free official fuel-price feeds. Full national coverage would need a paid aggregator (PetrolSpy, Informed Sources, MotorMouth — roughly A$250+ per month). That's a board cost decision, not an engineering risk. The free feeds already cover the bulk of Australia's population.</p>
+
+      <h2>What you see on the map</h2>
+      <p>The Petrol Price Map shows stations pinned with their current prices for each fuel type (ULP 91, PULP 95, ULP 98, Diesel, LPG). Switch between Map and List views at any time:</p>
+      <ul>
+        <li><strong>Map view:</strong> Stations pinned with current prices, colour-coded by price tier</li>
+        <li><strong>List view:</strong> Sort by distance from you, or by price (cheapest first)</li>
+      </ul>
+      <p>Both views read the same cached snapshot, so there's nothing to wait for. Tap a station to see the full price board and get directions.</p>
+
+      <h2>Servo Spy — your personal price watch</h2>
+      <p>The map shows prices now. Servo Spy watches them for you:</p>
+      <ol>
+        <li><strong>Star your servos</strong> — pick the stations you actually use</li>
+        <li><strong>Pick your fuel types</strong> — ULP 91, Diesel, whatever you run</li>
+        <li><strong>Set your threshold</strong> — e.g. "notify me if price drops more than 5¢/L" or "alert if price rises past $2.10/L"</li>
+        <li><strong>Get alerted</strong> — Servo Spy polls on the same schedule as the price map. The moment a watched station's price crosses your threshold, you get a push notification (and/or email, in-app) with the new price and an up/down arrow</li>
+      </ol>
+      <p>Servo Spy reuses your existing AutoBrain notification settings — no new preferences to learn.</p>
+
+      <h2>Plans & availability</h2>
+      <p>The Petrol Price Map is a <strong>paid data feature</strong> — the feeds cost money to access and maintain. It's included with:</p>
+      <table>
+        <thead><tr><th>Plan</th><th>Petrol Price Map</th><th>Servo Spy</th></tr></thead>
+        <tbody>
+          <tr><td>Free</td><td>❌</td><td>❌</td></tr>
+          <tr><td>Enthusiast ($5.90/mo or $59/yr)</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Garage ($11.90/mo or $119/yr)</td><td>✅</td><td>✅</td></tr>
+        </tbody>
+      </table>
+      <p>All paid plans include a 7-day free trial on monthly billing. Cancel before day 7 and you won't be charged.</p>
+
+      <h2>Self-hosting the Petrol Price Map</h2>
+      <p>If you self-host AutoBrain, the Petrol Price Map is opt-in: you acquire and configure your own fuel-price data provider API key (an <code>X-API-Key</code>-style key) in your environment. Without a key, the feature returns a clean "provider not configured" message rather than live or estimated data — every other AutoBrain feature keeps working unchanged.</p>
+      <p>This means you can run the full AutoBrain stack free on your own VPS, and only add paid data feeds if you want them.</p>
+
+      <h2>App access — limited for now</h2>
+      <p>The data feeds are live for WA and QLD, but the in-app home screen tile is temporarily unavailable while we finish discoverability work. Access is currently via direct link or support request until the next app release restores the home screen shortcut. Web access works fully.</p>
+
+      <h2>Getting started</h2>
+      <ol>
+        <li><strong>Start a trial</strong> — <a href="https://hosted.autobrainservice.app">hosted.autobrainservice.app</a> (Enthusiast or Garage, 7-day free trial)</li>
+        <li><strong>Open the Petrol Price Map</strong> — direct link in the app or web</li>
+        <li><strong>Allow location</strong> — or enter a suburb/postcode to centre the map</li>
+        <li><strong>Star your servos</strong> — tap the star on stations you use, pick fuel types, set thresholds</li>
+        <li><strong>Compare and fill</strong> — see the cheapest nearby price, log the fill-up in your fuel tracker</li>
+      </ol>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Which Australian states have live fuel prices in AutoBrain?</summary>
+          <p>Western Australia (via FuelWatch official government feed) and Queensland (via fuelpricesqld partner feed) are live now. NSW, ACT and Victoria are coming as partner-feed keys are issued.</p>
+        </details>
+        <details>
+          <summary>Is the Petrol Price Map free?</summary>
+          <p>No — it's a paid data feature included with AutoBrain's Enthusiast ($5.90/month or $59/year) and Garage ($11.90/month or $119/year) hosted plans. The free tier does not include live fuel prices.</p>
+        </details>
+        <details>
+          <summary>Can self-hosters use the Petrol Price Map?</summary>
+          <p>Yes. Self-hosted AutoBrain includes the Petrol Price Map code path. You supply your own fuel-price data API key (an X-API-Key-style key for your chosen provider) in your environment. Without a key, the feature returns a clean "provider not configured" message while every other AutoBrain feature keeps working.</p>
+        </details>
+        <details>
+          <summary>What is Servo Spy?</summary>
+          <p>Servo Spy lets you star your favourite servos, pick the fuel types you run, and set a custom % move threshold. It tracks each station's price versus the previous day and notifies you the moment it rises or drops past your threshold — reusing AutoBrain's existing notification settings (up/down arrows and colours).</p>
+        </details>
+        <details>
+          <summary>Does the Petrol Price Map work in the app?</summary>
+          <p>The data feeds are live for WA and QLD, but the in-app home screen tile is temporarily unavailable while discoverability work finishes. Access is currently via direct link or support request until the next app release restores the home screen shortcut.</p>
+        </details>
+      </div>
+
+      <p class="u-mt-28"><a class="cta" href="../petrol-price-map.html">See the Petrol Price Map feature page →</a> <a class="cta-outline" href="../hosted.html">Try AutoBrain free →</a></p>
+
+      <h2>Related reading</h2>
+      <ul>
+        <li><a href="are-petrol-prices-too-expensive.html">Are Petrol Prices Making Your Car Too Expensive to Keep? (2026 Guide)</a></li>
+        <li><a href="car-fuel-tracker-app-australia.html">Car Fuel Tracker Australia — Track Fuel Costs Per Kilometre</a></li>
+        <li><a href="../features.html">All AutoBrain Features</a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>© 2026 <span class="glow">AutoBrain</span> — a product of Perfection IT Services · ABN 25 839 782 423 · MIT-licensed open-source platform</div>
+    <div><a href="../privacy.html">Privacy</a> · <a href="../ai-data.html">AI & your data</a> · <a href="../about.html">About</a> · <a href="../changelog.html">Changelog</a> · <a href="../blog.html">Blog</a> · <a href="mailto:sales@autobrainservice.app">Contact</a> · <a href="https://github.com/CannonFodder151/autobrain">GitHub</a> · <a href="https://www.facebook.com/people/AutoBrain/61593071546666/" rel="noopener">Facebook</a></div>
+  </div</footer>
+
+<script src="../nav.js"></script>
+
+</body>
+</html>
