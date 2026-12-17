@@ -6,16 +6,24 @@
 <link>https://autobrainservice.app/blog.html</link>
 <atom:link href="https://autobrainservice.app/rss.xml" rel="self" type="application/rss+xml" />
 <language>en-AU</language>
-<lastBuildDate>Sat, 28 Nov 2026 00:00:00 +1000</lastBuildDate>
-<item>
-<title>Rego Status Deep Dive — Daily Expiry Tracking for Australian Vehicles</title>
-<description>How AutoBrain&#x27;s Rego Status works: daily rego expiry refresh, vehicle-card status badges, 30/7/1-day notifications, and instant expiry alerts. Enthusiast &amp; Garage plans.</description>
-<link>https://autobrainservice.app/blog/rego-status-deep-dive.html</link>
-<guid isPermaLink="true">https://autobrainservice.app/blog/rego-status-deep-dive.html</guid>
-<pubDate>Sat, 28 Nov 2026 00:00:00 +1000</pubDate>
-</item>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +1100</lastBuildDate>
+  <item>
+  <title>Rego Status Deep Dive — Daily Expiry Tracking for Australian Vehicles</title>
+  <description>How AutoBrain&#x27;s Rego Status works: daily rego expiry refresh, vehicle-card status badges, 30/7/1-day notifications, and instant expiry alerts. Enthusiast &amp; Garage plans.</description>
+  <link>https://autobrainservice.app/blog/rego-status-deep-dive.html</link>
+  <guid isPermaLink="true">https://autobrainservice.app/blog/rego-status-deep-dive.html</guid>
+  <pubDate>Sat, 28 Nov 2026 00:00:00 +1000</pubDate>
+  </item>
 
-<item>
+  <item>
+  <title>Petrol Price Map Australia — Live Fuel Prices for WA &amp; QLD</title>
+  <description>See live petrol and diesel prices near you. WA via FuelWatch, QLD via fuelpricesqld. NSW, ACT, VIC coming. Servo Spy watches your favourite servos. Paid feature on Enthusiast &amp; Garage plans.</description>
+  <link>https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html</link>
+  <guid isPermaLink="true">https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html</guid>
+  <pubDate>Thu, 17 Dec 2026 00:00:00 +1100</pubDate>
+  </item>
+
+  <item>
 <title>Vehicle Health Score Explained — Your Car&#x27;s 0–100 Health Rating</title>
 <description>How AutoBrain&#x27;s Vehicle Health Score works: OBD2 data, service history, driving patterns and AI analysis combined into one real-time 0–100 rating. Free tier available.</description>
 <link>https://autobrainservice.app/blog/vehicle-health-score-explained.html</link>
