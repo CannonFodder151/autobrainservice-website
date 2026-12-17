@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rego Status Deep Dive — Daily Expiry Tracking for Australian Vehicles</title>
+<meta name="description" content="How AutoBrain's Rego Status works: daily rego expiry refresh, vehicle-card status badges, 30/7/1-day notifications, and instant expiry alerts. Enthusiast & Garage plans.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://autobrainservice.app/blog/rego-status-deep-dive.html">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="AutoBrain">
+<meta property="og:title" content="Rego Status Deep Dive — Daily Expiry Tracking for Australian Vehicles">
+<meta property="og:description" content="Never miss a rego expiry again. AutoBrain checks every vehicle daily, shows a colour-coded badge on each vehicle card, and alerts you 30, 7, and 1 days out — plus the instant the state reports expired.">
+<meta property="og:url" content="https://autobrainservice.app/blog/rego-status-deep-dive.html">
+<meta property="og:image" content="https://autobrainservice.app/assets/blog/og/rego-status-deep-dive.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-11-28">
+<meta property="article:modified_time" content="2026-11-28">
+<meta property="article:author" content="https://autobrainservice.app/about.html#nathan">
+<meta property="article:section" content="Features">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rego Status Deep Dive — AutoBrain">
+<meta name="twitter:description" content="Daily rego expiry tracking, status badges on every vehicle card, and expiry notifications. Enthusiast & Garage plans.">
+<meta name="twitter:image" content="https://autobrainservice.app/assets/blog/og/rego-status-deep-dive.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "inLanguage": "en-AU",
+      "headline": "Rego Status Deep Dive — Daily Expiry Tracking for Australian Vehicles",
+      "articleSection": "Features",
+      "description": "How AutoBrain's Rego Status works: daily rego expiry refresh, vehicle-card status badges, 30/7/1-day notifications, and instant expiry alerts. Enthusiast & Garage plans.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://autobrainservice.app/#nathan",
+        "name": "Nathan",
+        "jobTitle": "IT professional and car enthusiast",
+        "url": "https://autobrainservice.app/about.html#nathan",
+        "worksFor": { "@type": "Organization", "name": "AutoBrain", "@id": "https://autobrainservice.app/#org" },
+        "sameAs": "https://www.linkedin.com/in/nathanmartina"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "AutoBrain",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://autobrainservice.app/assets/logo.png"
+        }
+      },
+      "datePublished": "2026-11-28",
+      "dateModified": "2026-11-28",
+      "mainEntityOfPage": "https://autobrainservice.app/blog/rego-status-deep-dive.html",
+      "image": "https://autobrainservice.app/assets/blog/og/rego-status-deep-dive.png",
+      "keywords": [
+        "rego status",
+        "vehicle registration tracking Australia",
+        "rego expiry notifications",
+        "AutoBrain features",
+        "Australian car maintenance"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://autobrainservice.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://autobrainservice.app/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Rego Status Deep Dive",
+          "item": "https://autobrainservice.app/blog/rego-status-deep-dive.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which AutoBrain plans include Rego Status?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Enthusiast ($5.90/month or $59/year) and Garage ($11.90/month or $119/year). Free keeps the basic on-demand Rego Lookup tool only — no daily refresh, no badge, no notifications." }
+        },
+        {
+          "@type": "Question",
+          "name": "How often does Rego Status refresh?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Once a day, around midnight in your account timezone. The AutoBrain backend queries the state rego feeds (through the AutoBrain Rego Lookup service) and writes a fresh status snapshot to your vehicle record." }
+        },
+        {
+          "@type": "Question",
+          "name": "What notifications will I get?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Expiry heads-up at 30 days, 7 days and 1 day out, plus a separate alert the moment the state flips your rego to expired or unregistered. Mute any of them under Settings → Notifications." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which states are covered?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Every Australian state and territory — NSW, VIC, QLD, WA, SA, TAS, ACT and NT. The lookup tool and the daily job route through the state-by-state AutoBrain Rego Lookup service." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work for multiple vehicles?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Garage plans cover up to 5 vehicles; every vehicle gets its own badge and its own notifications. Shared ownership rules (who gets the alerts) follow the same logic as the rest of AutoBrain's vehicle-sharing." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my rego data shared?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Lookups are scoped to your account, snapshots are stored against your own vehicle record, and nothing is shared with other owners or used to train models. Self-hosted instances keep every lookup on your own rego-lookup-api." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="../styles.css">
+<link rel="alternate" hreflang="en-AU" href="https://autobrainservice.app/blog/rego-status-deep-dive.html">
+<link rel="alternate" hreflang="x-default" href="https://autobrainservice.app/blog/rego-status-deep-dive.html">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="../index.html" class="brand u-inherit" aria-label="AutoBrain home">
+      <img src="../assets/logo.png" alt="AutoBrain logo" width="38" height="38">
+      <span><span class="a">Auto</span><span class="b">Brain</span></span>
+    </a>
+        <ul>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../selfhost.html">Self-Host</a></li>
+      <li><a href="../hosted.html">Plans</a></li>
+      <li><a href="../car-clubs.html">Car Clubs</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+      <li class="nav-more">
+        <button class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false">More &#9662;</button>
+        <ul class="more-menu">
+          <li><a href="../car-diagnostics.html">Diagnostics Guide</a></li>
+          <li><a href="../ha-coming-soon.html">HA Integration</a></li>
+          <li><a href="../changelog.html">Changelog</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../ai-data.html">AI & your data</a></li>
+        </ul>
+      </li>
+      <li><a class="cta nav-cta" href="https://demo.autobrainservice.app">Live Demo</a></li>
+      <li class="nav-theme"><button class="theme-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle light/dark theme">🌙</button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<section class="page">
+  <div class="container">
+    <a class="back-link" href="../blog.html">← Back to blog</a>
+    <article class="article">
+      <h1 class="u-post-title">Rego Status Deep Dive — <span class="b">Daily Expiry Tracking for Australian Vehicles</span></h1>
+      <p class="meta">AutoBrain Team · 28 November 2026 · Features · 7 min read</p>
+      <p class="lead">Never miss a rego expiry again. AutoBrain checks every vehicle daily, shows a colour-coded badge on each vehicle card, and alerts you 30, 7, and 1 days out — plus the instant the state reports your rego as expired or unregistered. Included on Enthusiast and Garage plans.</p>
+
+      <h2>Why Rego Status exists</h2>
+      <p>Registration expiry is the silent car ownership killer. You're busy, life happens, and suddenly you're driving unregistered — facing fines, defect notices, and insurance voidance. In Australia, driving unregistered can cost thousands in fines alone, not to mention the insurance nightmare if you're in an accident.</p>
+      <p>Most people rely on a sticker on the windscreen or a vague memory of "around June". That's not a system. AutoBrain's Rego Status turns rego from a background worry into a tracked, visible, alerting part of your car ownership dashboard.</p>
+
+      <h2>Three layers of protection</h2>
+      <p>Rego Status isn't one feature — it's three layers working together:</p>
+
+      <h3>1. Daily expiry refresh (the backbone)</h3>
+      <p>Every night around midnight (in your account timezone), a background job runs across every vehicle on Enthusiast and Garage plans. It calls the AutoBrain Rego Lookup service — the same state-by-state engine that powers the free on-demand lookup — and writes a fresh expiry snapshot to your vehicle record.</p>
+      <p>When you open AutoBrain in the morning, the rego expiry date on your vehicle card is already current. No manual refresh. No "last checked 40 days ago". The date you see is from last night.</p>
+
+      <h3>2. Vehicle-card status badge (the glance)</h3>
+      <p>Every vehicle card in AutoBrain now carries a colour-coded rego status badge:</p>
+      <ul>
+        <li><strong>Green</strong> — rego current, expiry more than 30 days away</li>
+        <li><strong>Amber</strong> — inside the warning window (30 days or less)</li>
+        <li><strong>Red</strong> — rego expired or unregistered today</li>
+      </ul>
+      <p>Tap the badge to drill into the full state record: VIN, body type, colour, fuel type, and the exact registration status as reported by the state authority. No guessing. No logging into a government portal.</p>
+
+      <h3>3. Expiry notifications (the safety net)</h3>
+      <p>Rego Status pushes notifications at four trigger points:</p>
+      <ul>
+        <li><strong>30 days out</strong> — "Your rego expires in 30 days. Time to renew."</li>
+        <li><strong>7 days out</strong> — "One week left. Renew now to avoid a lapse."</li>
+        <li><strong>1 day out</strong> — "Tomorrow is the last day. Renew today."</li>
+        <li><strong>Instant expiry alert</strong> — The moment the state feed reports your rego as expired or unregistered, you get a separate high-priority alert.</li>
+      </ul>
+      <p>All four notification types respect your Settings → Notifications preferences. Mute any of them individually. They deliver via your existing channels: push, email, in-app, Discord — whatever you've configured for AutoBrain.</p>
+
+      <h2>Every Australian state and territory</h2>
+      <p>The daily job and the on-demand lookup tool both route through the AutoBrain Rego Lookup service, which maintains integrations with:</p>
+      <ul>
+        <li><strong>NSW</strong> — Service NSW / RMS</li>
+        <li><strong>VIC</strong> — VicRoads</li>
+        <li><strong>QLD</strong> — TMR / Fuel Prices QLD partner feed</li>
+        <li><strong>WA</strong> — Department of Transport (FuelWatch feed)</li>
+        <li><strong>SA</strong> — Service SA</li>
+        <li><strong>TAS</strong> — Department of State Growth</li>
+        <li><strong>ACT</strong> — Access Canberra</li>
+        <li><strong>NT</strong> — NT Government</li>
+      </ul>
+      <p>Each state has its own API quirks, data formats, and rate limits. AutoBrain normalises all of them into a single consistent schema: VIN, make, model, year, body, colour, fuel type, registration status, and expiry date.</p>
+
+      <h2>Free vs Paid: what's the difference?</h2>
+      <table>
+        <thead><tr><th>Feature</th><th>Free Tier</th><th>Enthusiast / Garage</th></tr></thead>
+        <tbody>
+          <tr><td>On-demand Rego Lookup</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Daily expiry refresh</td><td>❌</td><td>✅</td></tr>
+          <tr><td>Vehicle-card status badge</td><td>❌</td><td>✅</td></tr>
+          <tr><td>Expiry notifications (30/7/1 day)</td><td>❌</td><td>✅</td></tr>
+          <tr><td>Instant expiry alert</td><td>❌</td><td>✅</td></tr>
+          <tr><td>Multiple vehicles</td><td>1 vehicle</td><td>1 (Enthusiast) / 5 (Garage)</td></tr>
+        </tbody>
+      </table>
+      <p>The free tier keeps the basic Rego Lookup tool — type a plate, get the current state record. It's useful for a one-off check when buying a car or verifying a mate's rego. But it doesn't track, doesn't badge, and doesn't alert.</p>
+
+      <h2>Self-hosting Rego Status</h2>
+      <p>If you self-host AutoBrain, Rego Status uses the open <a href="https://github.com/CannonFodder151/rego-lookup-api">rego-lookup-api</a> plus the same daily Celery beat job the rest of AutoBrain runs. Wire your own state API keys (or use the public endpoints where available), enable the rego refresh beat, and you get the same daily tracking, badges, and notifications on your own infrastructure — free, no subscription.</p>
+
+      <h2>Real example: Sarah's 2015 Corolla</h2>
+      <p>Sarah drives a 2015 Toyota Corolla in Sydney. She's on the Enthusiast plan. Her rego expires 15 March.</p>
+      <ul>
+        <li><strong>13 Feb:</strong> 30-day notification fires. Sarah sees the amber badge on her vehicle card. She taps it, sees the expiry date, and renews online via Service NSW.</li>
+        <li><strong>14 Feb:</strong> Renewal processed. State feed updates overnight.</li>
+        <li><strong>15 Feb:</strong> Daily job runs. New expiry date (15 March next year) written to vehicle record. Badge turns green. Sarah gets no 7-day or 1-day notifications because she already renewed.</li>
+      </ul>
+      <p>If Sarah had forgotten, the 7-day and 1-day notifications would have caught her. If the state had rejected her renewal (expired payment, inspection due), the instant expiry alert would have fired the moment the feed flipped to "unregistered".</p>
+
+      <h2>Privacy by design</h2>
+      <p>Rego lookups are scoped to your account. The daily snapshots are stored against your own vehicle record. Nothing is shared with other owners, aggregated into analytics, or used to train models. Self-hosted instances keep every lookup on your own rego-lookup-api — the state feeds never see your AutoBrain server unless you configure a proxy.</p>
+
+      <h2>Getting started</h2>
+      <ol>
+        <li><strong>Upgrade to Enthusiast or Garage</strong> — <a href="https://hosted.autobrainservice.app">hosted.autobrainservice.app</a> (7-day free trial on monthly plans)</li>
+        <li><strong>Add your vehicle</strong> — rego lookup auto-fills VIN, make, model, year, body, colour</li>
+        <li><strong>Check the badge</strong> — open the app, see the green/amber/red status on your vehicle card</li>
+        <li><strong>Configure notifications</strong> — Settings → Notifications → Rego expiry (enable/disable 30/7/1 day and instant alerts)</li>
+      </ol>
+
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>Which AutoBrain plans include Rego Status?</summary>
+          <p><strong>Enthusiast ($5.90/month or $59/year)</strong> and <strong>Garage ($11.90/month or $119/year)</strong>. Free keeps the basic on-demand Rego Lookup tool only — no daily refresh, no badge, no notifications.</p>
+        </details>
+        <details>
+          <summary>How often does Rego Status refresh?</summary>
+          <p>Once a day, around midnight in your account timezone. The AutoBrain backend queries the state rego feeds (through the AutoBrain Rego Lookup service) and writes a fresh status snapshot to your vehicle record.</p>
+        </details>
+        <details>
+          <summary>What notifications will I get?</summary>
+          <p>Expiry heads-up at <strong>30 days, 7 days and 1 day</strong> out, plus a separate alert the moment the state flips your rego to <strong>expired or unregistered</strong>. Mute any of them under Settings → Notifications.</p>
+        </details>
+        <details>
+          <summary>Which states are covered?</summary>
+          <p>Every Australian state and territory — NSW, VIC, QLD, WA, SA, TAS, ACT and NT. The lookup tool and the daily job route through the state-by-state AutoBrain Rego Lookup service.</p>
+        </details>
+        <details>
+          <summary>Does it work for multiple vehicles?</summary>
+          <p>Yes. Garage plans cover up to 5 vehicles; every vehicle gets its own badge and its own notifications. Shared ownership rules (who gets the alerts) follow the same logic as the rest of AutoBrain's vehicle-sharing.</p>
+        </details>
+        <details>
+          <summary>Is my rego data shared?</summary>
+          <p>No. Lookups are scoped to your account, snapshots are stored against your own vehicle record, and nothing is shared with other owners or used to train models. Self-hosted instances keep every lookup on your own rego-lookup-api.</p>
+        </details>
+      </div>
+
+      <p class="u-mt-28"><a class="cta" href="../rego-status.html">See the Rego Status feature page →</a> <a class="cta-outline" href="../hosted.html">Try AutoBrain free →</a></p>
+
+      <h2>Related reading</h2>
+      <ul>
+        <li><a href="free-rego-lookup-australia.html">Rego Lookup Australia — Auto-fill VIN & Vehicle Details</a></li>
+        <li><a href="how-to-check-rego-status-australia.html">How to Check Your Rego Status in Australia — Free 2026 Guide</a></li>
+        <li><a href="../features.html">All AutoBrain Features</a></li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>© 2026 <span class="glow">AutoBrain</span> — a product of Perfection IT Services · ABN 25 839 782 423 · MIT-licensed open-source platform</div>
+    <div><a href="../privacy.html">Privacy</a> · <a href="../ai-data.html">AI & your data</a> · <a href="../about.html">About</a> · <a href="../changelog.html">Changelog</a> · <a href="../blog.html">Blog</a> · <a href="mailto:sales@autobrainservice.app">Contact</a> · <a href="https://github.com/CannonFodder151/autobrain">GitHub</a> · <a href="https://www.facebook.com/people/AutoBrain/61593071546666/" rel="noopener">Facebook</a></div>
+  </div</footer>
+
+<script src="../nav.js"></script>
+
+</body>
+</html>
