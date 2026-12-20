@@ -201,13 +201,13 @@
         <tbody>
           <tr><td><strong>WA</strong></td><td>🟡 Planned</td><td>Charging feed to be confirmed</td><td>Chargefox, Evie, Tesla, Jolt, Synergy, Horizon, more</td></tr>
           <tr><td><strong>QLD</strong></td><td>🟡 Planned</td><td>Charging feed to be confirmed</td><td>Chargefox, Evie, Tesla, Jolt, NRMA, BP Pulse, more</td></tr>
-          <tr><td><strong>NSW</strong></td><td>🟡 Pending</td><td>Partner feed API key awaited</td><td>Chargefox, Evie, Tesla, NRMA, Jolt, BP Pulse, Ampol</td></tr>
-          <tr><td><strong>VIC</strong></td><td>🟡 Pending</td><td>Partner feed API key awaited</td><td>Chargefox, Evie, Tesla, Jolt, Ampol, BP Pulse, NRMA</td></tr>
-          <tr><td><strong>ACT</strong></td><td>🟡 Pending</td><td>Partner feed API key awaited</td><td>Chargefox, Evie, Tesla, Jolt, NRMA</td></tr>
+          <tr><td><strong>NSW</strong></td><td>🟡 Planned</td><td>Charging feed to be confirmed</td><td>Chargefox, Evie, Tesla, NRMA, Jolt, BP Pulse, Ampol</td></tr>
+          <tr><td><strong>VIC</strong></td><td>🟡 Planned</td><td>Charging feed to be confirmed</td><td>Chargefox, Evie, Tesla, Jolt, Ampol, BP Pulse, NRMA</td></tr>
+          <tr><td><strong>ACT</strong></td><td>🟡 Planned</td><td>Charging feed to be confirmed</td><td>Chargefox, Evie, Tesla, Jolt, NRMA</td></tr>
           <tr><td><strong>SA, NT, TAS</strong></td><td>⚪ Future</td><td>Under investigation</td><td>TBD</td></tr>
         </tbody>
       </table>
-      <p>The architecture is state-agnostic. Each state lights up as its feed becomes available. Self-hosters can wire any feed with an API key immediately.</p>
+      <p>The architecture is state-agnostic. Each state is planned to light up as its feed becomes available. Once shipped, self-hosters will be able to wire a feed with their own API key.</p>
 
       <h2>Real savings: the math</h2>
       <p>Let's say you drive a Tesla Model 3 RWD (60 kWh usable) 20,000 km/year in Sydney. You do 60% public charging (no home charger). That's ~12,000 km on public = ~2,400 kWh/year = ~40 charging sessions.</p>
@@ -218,36 +218,30 @@
       </ul>
       <p>For fleet or high-mileage drivers, the savings scale linearly. A rideshare driver doing 60,000 km/year on public charging could save $1,000+/year.</p>
 
-      <h2>Integration with the EV Log Book</h2>
-      <p>Electric Spy doesn't exist in isolation. Every charge at a watched station auto-logs to your EV Log Book:</p>
+      <h2>Planned integration with the EV Log Book</h2>
+      <p>Electric Spy is planned to work alongside the EV Log Book (also coming Q4 2026). When both ship, a charge at a watched station is planned to auto-log to your EV Log Book:</p>
       <ul>
-        <li><strong>kWh added, duration, cost, station, connector</strong> — all captured</li>
-        <li><strong>$/100km and kWh/100km</strong> — real-world efficiency per charge and rolling average</li>
-        <li><strong>Home vs public, AC vs DC</strong> — split your costs by charging type</li>
+        <li><strong>kWh added, duration, cost, station, connector</strong> — planned auto-capture</li>
+        <li><strong>$/100km and kWh/100km</strong> — planned real-world efficiency per charge and rolling average</li>
+        <li><strong>Home vs public, AC vs DC</strong> — planned cost split by charging type</li>
         <li><strong>Time-of-use aware</strong> — enter your home tariff, see home charging cost per session</li>
-        <li><strong>ATO-compatible exports</strong> — work-related charging claims in the same CSV/JSON as fuel</li>
+        <li><strong>ATO-compatible exports</strong> — planned work-related charging claims in the same CSV/JSON as fuel</li>
       </ul>
-      <p>Route planning uses your vehicle's real consumption from the EV Log Book, not WLTP figures. Enter a destination, see stops optimised for lowest total cost, fastest time, or your preferred networks.</p>
+      <p>Route planning is planned to use your vehicle's real consumption from the EV Log Book, not WLTP figures — enter a destination and see stops optimised for lowest total cost, fastest time, or your preferred networks.</p>
 
-      <h2>Self-hosters: bring your own feed</h2>
-      <p>Self-hosted AutoBrain includes the full Electric Spy code path. You provide your own charging-feed API keys in the environment configuration:</p>
-      <pre><code># Example environment variables for self-hosted Electric Spy
-ELECTRIC_SPY_WA_FEED_URL=https://api.fuelwatch.wa.gov.au/ev
-ELECTRIC_SPY_QLD_FEED_URL=https://api.fuelpricesqld.com.au/ev
-ELECTRIC_SPY_POLL_INTERVAL_MINUTES=30
-</code></pre>
-      <p>The existing Celery beat schedule polls the feeds and triggers alerts on your infrastructure. No data leaves your server unless you configure it to.</p>
+      <h2>Self-hosters: bring your own feed (planned)</h2>
+      <p>Electric Spy is not shipped yet. Self-hosted AutoBrain is planned to get the same code path, using your own charging-feed API keys in the environment configuration when it launches. Specific environment variables and feed URLs are not finalised — there are no EV charging feeds live today.</p>
 
       <h2>Plans & availability</h2>
       <table>
         <thead><tr><th>Feature</th><th>Free</th><th>Enthusiast ($5.90/mo)</th><th>Garage ($11.90/mo)</th><th>Self-Hosted</th></tr></thead>
         <tbody>
           <tr><td>EV vehicle creation & manual charge logging</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>Electric Spy price alerts (planned)</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>Watchlist with custom thresholds</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>Route planning with charge cost</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>EV Log Book efficiency dashboard</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>PHEV dual-source tracking</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Electric Spy price alerts (planned)</td><td>❌</td><td>Planned</td><td>Planned</td><td>Planned</td></tr>
+          <tr><td>Watchlist with custom thresholds (planned)</td><td>❌</td><td>Planned</td><td>Planned</td><td>Planned</td></tr>
+          <tr><td>Route planning with charge cost (planned)</td><td>❌</td><td>Planned</td><td>Planned</td><td>Planned</td></tr>
+          <tr><td>EV Log Book efficiency dashboard (planned)</td><td>❌</td><td>Planned</td><td>Planned</td><td>Planned</td></tr>
+          <tr><td>PHEV dual-source tracking (planned)</td><td>❌</td><td>Planned</td><td>Planned</td><td>Planned</td></tr>
         </tbody>
       </table>
 
