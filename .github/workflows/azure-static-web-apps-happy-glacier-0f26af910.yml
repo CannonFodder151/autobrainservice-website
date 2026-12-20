@@ -8,6 +8,10 @@ permissions:
   pull-requests: write
 
 on:
+  # AUT-1506: automerge merges via GITHUB_TOKEN, whose push events do not
+  # trigger workflows. workflow_dispatch lets a deploy be started manually
+  # (or via the Actions API) after such merges.
+  workflow_dispatch:
   push:
     branches:
       - main
