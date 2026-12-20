@@ -67,7 +67,7 @@
      "name": "What is predictive car maintenance?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Predictive maintenance uses data — OBD2 sensor readings, service history, driving patterns, and time-based intervals — to forecast when a component is likely to fail, so you can replace it before it breaks down. It's the same concept used in aviation and manufacturing, applied to your car."
+      "text": "Predictive maintenance uses data — service history, mileage, fuel fill-ups, fault codes and diagnostic records — to flag overdue items and recurring patterns, so you can address issues before they cause a breakdown."
      }
     },
     {
@@ -75,7 +75,7 @@
      "name": "How does AI help with car diagnostics?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "AI analyses patterns across thousands of data points — OBD2 live data, historical fault codes, service records, mileage, and driving style — to identify early warning signs that humans and simple threshold checks miss. For example, a gradually declining O2 sensor voltage might not trigger a code yet, but AI can flag the trend and predict a failure within 2,000 km."
+      "text": "AI can enrich diagnostics by analysing your fault code history, service records, fuel efficiency and manually entered OBD-II codes to suggest likely causes and patterns. The deterministic rule-based path runs first and still returns a complete answer when the AI model is unreachable."
      }
     },
     {
@@ -83,7 +83,7 @@
      "name": "Can AutoBrain predict car breakdowns?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes — AutoBrain's AI continuously monitors your OBD2 data, service history, and driving patterns. It sends alerts when it detects early warning signs of component wear, coolant degradation, brake pad thickness trends, and battery health decline. You get notified before the breakdown, not after."
+      "text": "AutoBrain flags overdue services, recurring fault codes and changes in your fuel efficiency from the records you log, and summarises them in your Vehicle Health Score. Live OBD2 sensor monitoring is not available today; it is planned for the custom AutoBrain OBD2 adapter (in development)."
      }
     },
     {
@@ -91,7 +91,7 @@
      "name": "How much does predictive maintenance save?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Studies show predictive maintenance reduces unexpected repair costs by 25–30% and extends component life by 20–40%. For Australian drivers, that's typically $500–$2,000 per year in avoided emergency repairs, towing fees, and rental cars while your vehicle is in the shop."
+      "text": "We don't publish a savings percentage — we haven't run a controlled benchmark, so any number would be invented. Catching an overdue service or recurring fault code early can avoid a tow or emergency repair; your actual savings depend on the vehicle, the fault and how early it's caught."
      }
     },
     {
@@ -99,7 +99,7 @@
      "name": "Does predictive maintenance work on older cars?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes. Any car built after 2006 (all Australian OBD2-compliant vehicles) can benefit. While newer cars provide more sensor data, even a basic OBD2 connection gives enough information for AI to track engine health trends, coolant temperature patterns, and fuel system efficiency over time."
+      "text": "Yes. Any vehicle can get value from logging its service records, fuel fill-ups, diagnostic history and OBD-II codes — no special hardware or model year is required."
      }
     }
    ]
@@ -178,26 +178,26 @@
       <p class="lead">Your car doesn't break down randomly — it gives warnings. The problem is, most drivers don't know how to read them. AI does.</p>
 
       <h2>What is predictive car maintenance?</h2>
-      <p>Predictive maintenance is the idea that you should fix things <em>before</em> they break — not after you're stranded on the side of the Hume with the hazards on. It's not new. Airlines have been doing it for decades, monitoring engine sensors to swap parts before they fail mid-flight. The difference now is that the same technology fits in your phone and a $25 Bluetooth adapter.</p>
-      <p>The concept is straightforward: collect data (OBD2 sensor readings, service history, mileage, driving patterns), analyse it for trends, and alert you when a component is showing early signs of wear — often weeks or months before it would trigger a warning light or cause a breakdown.</p>
+      <p>Predictive maintenance is the idea that you should fix things <em>before</em> they break — not after you're stranded on the side of the Hume with the hazards on. It's not new. Airlines have been doing it for decades, monitoring engine sensors to swap parts before they fail mid-flight. For car owners, the building blocks are the records you already log: service history, mileage, fuel fill-ups, fault codes and diagnostics.</p>
+      <p>The concept is straightforward: collect your vehicle's records, analyse them for overdue items and patterns, and flag issues when a service interval is due or a fault code keeps recurring.</p>
 
-      <h2>How AI makes it possible for your car</h2>
-      <p>A traditional OBD2 scanner tells you what's wrong right now — a snapshot. AI looks at the movie. It tracks:</p>
+      <h2>How AutoBrain makes it possible for your car</h2>
+      <p>A traditional OBD2 scanner tells you what's wrong right now — a snapshot. AutoBrain works from your vehicle's records over time. It tracks:</p>
       <ul>
-        <li><strong>OBD2 live data trends</strong> — coolant temperature creeping up 2°C per month, O2 sensor voltage slowly declining, fuel trim drifting lean.</li>
         <li><strong>Fault code history</strong> — intermittent codes that come and go, which often signal a component on its way out.</li>
         <li><strong>Service intervals</strong> — when you last changed oil, filters, brake fluid, coolant — and whether the current conditions suggest you're overdue.</li>
-        <li><strong>Driving patterns</strong> — short trips that cook the battery, heavy stop-start city driving that wears brakes faster, highway cruising that's gentler on the engine.</li>
+        <li><strong>Fuel efficiency trends</strong> — changes in L/100km from your fill-up history that can hint at a developing issue.</li>
+        <li><strong>Diagnostic history</strong> — open and resolved issues recorded against the vehicle.</li>
       </ul>
-      <p>The AI learns your car's normal behaviour and flags deviations. A human mechanic does the same thing during a service — but only once every 6 months or 10,000 km. AI does it continuously.</p>
+      <p>AutoBrain's rules flag overdue services, recurring fault codes and changes in your records; AI can enrich the analysis when reachable. A human mechanic does the same thing during a service — but only once every 6 months or 10,000 km. AutoBrain works from your records whenever you open it.</p>
 
-      <h2>Real examples: what predictive maintenance catches</h2>
-      <p>Here are cases from AutoBrain users in Australia:</p>
+      <h2>What predictive maintenance flags in practice</h2>
+      <p>These are the patterns AutoBrain's rule-based checks are designed to surface:</p>
       <ul>
-        <li><strong>Battery about to die.</strong> A user in Melbourne got an alert that their battery's resting voltage had dropped below 12.4V over three weeks. The battery was 4 years old. They replaced it at home for $120 instead of getting a $300 roadside callout on a Monday morning.</li>
-        <li><strong>Coolant system issue.</strong> AutoBrain flagged that a 2018 Hyundai Tucson's coolant temperature was reaching operating temperature 15% slower than usual — classic sign of a stuck-open thermostat. The user got it replaced for $250 before it failed completely and caused overheating.</li>
-        <li><strong>Brake pad wear.</strong> By tracking the distance between service events and driving style (heavy city braking), AutoBrain predicted brake pad replacement was due within 3,000 km. The user scheduled it during a routine service — no emergency brake job needed.</li>
-        <li><strong>Fuel system drift.</strong> A slow increase in long-term fuel trim indicated a developing vacuum leak. The user's mechanic confirmed a cracked PCV hose during the next service — a $15 part that, if ignored, would have caused rough running and poor fuel economy for months.</li>
+        <li><strong>Recurring fault codes.</strong> A code you've logged more than once is flagged in your diagnostic history so you can investigate the root cause.</li>
+        <li><strong>Overdue service items.</strong> Service records are compared against time and kilometre intervals, so a due item is visible before it becomes a breakdown.</li>
+        <li><strong>Fuel efficiency drift.</strong> A change in your real-world L/100km from fill-up history is visible alongside your service and diagnostic records.</li>
+        <li><strong>Health score components.</strong> Diagnostics, maintenance, fuel efficiency, OBD-II codes and parts inventory each contribute to your Vehicle Health Score so you can see which area needs attention.</li>
       </ul>
 
       <h2>Predictive vs. reactive vs. scheduled maintenance</h2>
@@ -207,51 +207,46 @@
         <li><strong>Reactive maintenance</strong> — fix it when it breaks. Cheapest in the short term, most expensive when you factor in towing, emergency repairs, rental cars, and the inconvenience of being without a vehicle.</li>
         <li><strong>Predictive maintenance</strong> — use data to replace parts at the optimal time: not too early (wasting money), not too late (risking breakdown). This is where AI adds the most value.</li>
       </ul>
-      <p>AutoBrain combines all three. Scheduled reminders keep you on track. OBD2 monitoring catches developing issues. And AI analysis ties it together, giving you a single view of your car's health with actionable alerts.</p>
+      <p>AutoBrain combines all three. Scheduled reminders keep you on track. Fault code and service history checks surface recurring issues. AI analysis enriches the picture when reachable, giving you a single view of your car's health.</p>
 
       <h2>How much does predictive maintenance save Australian drivers?</h2>
-      <p>The numbers are significant:</p>
-      <ul>
-        <li><strong>25–30% reduction in unexpected repair costs</strong> — because you're catching issues early.</li>
-        <li><strong>20–40% longer component life</strong> — because you're not replacing parts prematurely.</li>
-        <li><strong>$500–$2,000 per year in avoided costs</strong> — towing alone averages $200–$400 in metro areas, more in regional Australia.</li>
-        <li><strong>Higher resale value</strong> — a documented service history with predictive data shows a buyer the car was meticulously maintained.</li>
-      </ul>
+      <p>We don't publish a savings percentage — we haven't run a controlled benchmark, so any number would be invented. What we can say is qualitative: catching an overdue service or a recurring fault code before it becomes a breakdown can avoid a tow or emergency repair. Your actual savings depend on the vehicle, the fault and how early it's caught.</p>
+      <p>A documented service history and diagnostic record also gives a future buyer confidence in how the car was maintained.</p>
 
       <h2>Getting started with predictive maintenance</h2>
       <p>You don't need expensive equipment. Here's what you need:</p>
       <ol>
-        <li><strong>An ELM327 Bluetooth adapter</strong> ($15–$40 AUD) — plugs into your car's OBD2 port.</li>
-        <li><strong>AutoBrain</strong> (free tier available) — connects to the adapter and starts collecting data immediately.</li>
-        <li><strong>Time.</strong> The AI needs 2–4 weeks of driving data to establish your car's baseline. After that, it starts sending alerts when it detects anomalies.</li>
+        <li><strong>AutoBrain</strong> (free tier available) — log your service history, fuel fill-ups and any OBD-II codes you've read.</li>
+        <li><strong>Regular record keeping.</strong> Add services when they happen and enter fault codes from any scanner or workshop report.</li>
+        <li><strong>Check your Vehicle Health Score</strong> — it's calculated from your current records whenever requested, with a five-component breakdown.</li>
       </ol>
-      <p>For the best results, keep the adapter plugged in (they draw minimal power) and use AutoBrain's trip logging so the AI can correlate driving patterns with sensor data.</p>
+      <p>No OBD2 adapter is required today; live OBD2 data is planned for the custom AutoBrain OBD2 adapter (in development). Generic ELM327 adapters are not supported.</p>
 
       <h2>Frequently asked questions</h2>
       <div class="faq">
         <details>
           <summary>What is predictive car maintenance?</summary>
-          <p>Predictive maintenance uses data — OBD2 sensor readings, service history, driving patterns, and time-based intervals — to forecast when a component is likely to fail, so you can replace it before it breaks down. It's the same concept used in aviation and manufacturing, applied to your car.</p>
+          <p>Predictive maintenance uses data — service history, mileage, fuel fill-ups, fault codes and diagnostic records — to flag overdue items and recurring patterns, so you can address issues before they cause a breakdown.</p>
         </details>
         <details>
           <summary>How does AI help with car diagnostics?</summary>
-          <p>AI analyses patterns across thousands of data points — OBD2 live data, historical fault codes, service records, mileage, and driving style — to identify early warning signs that humans and simple threshold checks miss. For example, a gradually declining O2 sensor voltage might not trigger a code yet, but AI can flag the trend and predict a failure within 2,000 km.</p>
+          <p>AI can enrich diagnostics by analysing your fault code history, service records, fuel efficiency and manually entered OBD-II codes to suggest likely causes and patterns. The deterministic rule-based path runs first and still returns a complete answer when the AI model is unreachable.</p>
         </details>
         <details>
           <summary>Can AutoBrain predict car breakdowns?</summary>
-          <p>Yes — AutoBrain's AI continuously monitors your OBD2 data, service history, and driving patterns. It sends alerts when it detects early warning signs of component wear, coolant degradation, brake pad thickness trends, and battery health decline. You get notified before the breakdown, not after.</p>
+          <p>AutoBrain flags overdue services, recurring fault codes and changes in your fuel efficiency from the records you log, and summarises them in your Vehicle Health Score. Live OBD2 sensor monitoring is not available today; it is planned for the custom AutoBrain OBD2 adapter (in development).</p>
         </details>
         <details>
           <summary>How much does predictive maintenance save?</summary>
-          <p>Studies show predictive maintenance reduces unexpected repair costs by 25–30% and extends component life by 20–40%. For Australian drivers, that's typically $500–$2,000 per year in avoided emergency repairs, towing fees, and rental cars while your vehicle is in the shop.</p>
+          <p>We don't publish a savings percentage — we haven't run a controlled benchmark, so any number would be invented. Catching an overdue service or recurring fault code early can avoid a tow or emergency repair; your actual savings depend on the vehicle, the fault and how early it's caught.</p>
         </details>
         <details>
           <summary>Does predictive maintenance work on older cars?</summary>
-          <p>Yes. Any car built after 2006 (all Australian OBD2-compliant vehicles) can benefit. While newer cars provide more sensor data, even a basic OBD2 connection gives enough information for AI to track engine health trends, coolant temperature patterns, and fuel system efficiency over time.</p>
+          <p>Yes. Any vehicle can get value from logging its service records, fuel fill-ups, diagnostic history and OBD-II codes — no special hardware or model year is required.</p>
         </details>
       </div>
 
-      <p class="u-mt-28">Start predicting failures before they happen. <a href="https://demo.autobrainservice.app">Try the live demo</a> or <a href="../hosted.html">see hosted plans</a> — free tier includes OBD2 monitoring.</p>
+      <p class="u-mt-28">Start with your car's records. <a href="https://demo.autobrainservice.app">Try the live demo</a> or <a href="../hosted.html">see hosted plans</a> — the free tier covers fuel, service, logbook and parts tracking.</p>
     
       <h2>Related guides</h2>
       <ul>
