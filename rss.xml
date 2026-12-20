@@ -6,40 +6,45 @@
 <link>https://autobrainservice.app/blog.html</link>
 <atom:link href="https://autobrainservice.app/rss.xml" rel="self" type="application/rss+xml" />
 <language>en-AU</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +1100</lastBuildDate>
-  <item>
-  <title>Rego Status Deep Dive — Daily Expiry Tracking for Australian Vehicles</title>
-  <description>How AutoBrain&#x27;s Rego Status works: daily rego expiry refresh, vehicle-card status badges, 30/7/1-day notifications, and instant expiry alerts. Enthusiast &amp; Garage plans.</description>
-  <link>https://autobrainservice.app/blog/rego-status-deep-dive.html</link>
-  <guid isPermaLink="true">https://autobrainservice.app/blog/rego-status-deep-dive.html</guid>
-  <pubDate>Sat, 28 Nov 2026 00:00:00 +1000</pubDate>
-  </item>
-
-  <item>
-  <title>Petrol Price Map Australia — Live Fuel Prices for WA &amp; QLD</title>
-  <description>See live petrol and diesel prices near you. WA via FuelWatch, QLD via fuelpricesqld. NSW, ACT, VIC coming. Servo Spy watches your favourite servos. Paid feature on Enthusiast &amp; Garage plans.</description>
-  <link>https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html</link>
-  <guid isPermaLink="true">https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html</guid>
-  <pubDate>Thu, 17 Dec 2026 00:00:00 +1100</pubDate>
-  </item>
-
-  <item>
+<lastBuildDate>Sun, 20 Dec 2026 13:36:04 +0000</lastBuildDate>
+<item>
+<title>How AutoBrain Saves Money on Fuel &amp; Maintenance (2026)</title>
+<description>Track real fuel costs, plan maintenance before it fails and keep tax-ready records. Practical fuel efficiency tips and vehicle cost tracking for Australian drivers.</description>
+<link>https://autobrainservice.app/blog/autobrain-save-money-fuel-maintenance.html</link>
+<guid isPermaLink="true">https://autobrainservice.app/blog/autobrain-save-money-fuel-maintenance.html</guid>
+<pubDate>Sun, 20 Dec 2026 00:00:00 +1000</pubDate>
+</item>
+<item>
+<title>Petrol Price Map Australia — Live Fuel Prices WA, NSW &amp; QLD</title>
+<description>See live petrol and diesel prices near you. WA via FuelWatch, NSW/ACT via FuelCheck, QLD via fuelpricesqld. VIC coming. Servo Spy watches your favourite servos. Paid feature.</description>
+<link>https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html</link>
+<guid isPermaLink="true">https://autobrainservice.app/blog/petrol-price-map-australia-live-fuel-prices.html</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +1000</pubDate>
+</item>
+<item>
+<title>Rego Status Deep Dive — Daily Expiry Tracking AU</title>
+<description>How AutoBrain&#x27;s Rego Status works: daily expiry refresh, status badges, 30/7/1-day alerts, and instant expiry notifications. Enthusiast &amp; Garage plans.</description>
+<link>https://autobrainservice.app/blog/rego-status-deep-dive.html</link>
+<guid isPermaLink="true">https://autobrainservice.app/blog/rego-status-deep-dive.html</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +1000</pubDate>
+</item>
+<item>
 <title>Vehicle Health Score Explained — Your Car&#x27;s 0–100 Health Rating</title>
-<description>How AutoBrain&#x27;s Vehicle Health Score works: OBD2 data, service history, driving patterns and AI analysis combined into one real-time 0–100 rating. Free tier available.</description>
+<description>How AutoBrain&#x27;s Vehicle Health Score works: OBD2 codes, service history, driving patterns and AI analysis combined into one 0–100 rating. Free tier available.</description>
 <link>https://autobrainservice.app/blog/vehicle-health-score-explained.html</link>
 <guid isPermaLink="true">https://autobrainservice.app/blog/vehicle-health-score-explained.html</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +1000</pubDate>
 </item>
 <item>
 <title>Electric Spy — EV Charging Price Watch for Australia</title>
-<description>Star your favourite chargers, set price-per-kWh thresholds, get alerts when prices move. Live WA &amp; QLD feeds, more states coming. The EV cousin of Servo Spy.</description>
+<description>Planned for Q4 2026: star your favourite chargers, set price-per-kWh thresholds and get alerts when prices move. The EV cousin of Servo Spy.</description>
 <link>https://autobrainservice.app/blog/electric-spy-charging-price-watch.html</link>
 <guid isPermaLink="true">https://autobrainservice.app/blog/electric-spy-charging-price-watch.html</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +1000</pubDate>
 </item>
 <item>
 <title>PHEV Tracking Australia — Dual-Source Fuel &amp; Electric Dashboard</title>
-<description>One dashboard for your plug-in hybrid: petrol logs, charge sessions, real-world EV vs petrol split, and combined $/100km. PHEV support with EV/HEV/PHEV/ICE powertrain enum.</description>
+<description>Planned for Q4 2026: one dashboard for your plug-in hybrid — petrol logs, charge sessions, real-world EV vs petrol split, and combined $/100km.</description>
 <link>https://autobrainservice.app/blog/phev-tracking-australia-guide.html</link>
 <guid isPermaLink="true">https://autobrainservice.app/blog/phev-tracking-australia-guide.html</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +1000</pubDate>
@@ -51,7 +56,6 @@
 <guid isPermaLink="true">https://autobrainservice.app/blog/ai-car-diagnostics-how-it-works.html</guid>
 <pubDate>Fri, 27 Nov 2026 00:00:00 +1000</pubDate>
 </item>
-
 <item>
 <title>How to Self-Host AutoBrain on a $5 VPS — Complete Guide (2026)</title>
 <description>Self-host AutoBrain on a cheap $5/month VPS. Step-by-step guide with Docker Compose, Nginx, SSL, and backup. Free, open-source, your data stays yours.</description>
@@ -75,7 +79,7 @@
 </item>
 <item>
 <title>OBD2 Adapter Buying Guide Australia 2026</title>
-<description>Best OBD2 adapter for Australia in 2026: ELM327 Bluetooth vs WiFi vs USB, which clones to avoid, and what works with AutoBrain and Torque.</description>
+<description>Best OBD2 adapter for Australia in 2026: ELM327 Bluetooth vs WiFi vs USB, which clones to avoid, and what works with Torque and Car Scanner.</description>
 <link>https://autobrainservice.app/blog/obd2-adapter-buying-guide-2026.html</link>
 <guid isPermaLink="true">https://autobrainservice.app/blog/obd2-adapter-buying-guide-2026.html</guid>
 <pubDate>Thu, 01 Oct 2026 00:00:00 +1000</pubDate>
@@ -236,14 +240,14 @@
 </item>
 <item>
 <title>OBD2 Code Reader App Australia — Free Car Diagnostic Tool</title>
-<description>Free OBD2 code reader app for Australia — scan check engine light codes, get plain-English explanations and repair cost estimates. Works with any ELM327 adapter.</description>
+<description>Compare OBD2 code reader apps for Australia — scan check engine light codes, get plain-English explanations and Australian repair cost estimates.</description>
 <link>https://autobrainservice.app/blog/obd2-code-reader-app-australia.html</link>
 <guid isPermaLink="true">https://autobrainservice.app/blog/obd2-code-reader-app-australia.html</guid>
 <pubDate>Tue, 25 Aug 2026 00:00:00 +1000</pubDate>
 </item>
 <item>
 <title>Predictive Maintenance for Cars — AI Diagnostics That Prevent Breakdowns</title>
-<description>How AI predictive maintenance catches car problems before they strand you. AutoBrain analyses OBD2 data, service history and driving patterns to predict failures.</description>
+<description>How AI predictive maintenance catches car problems before they strand you. AutoBrain analyses OBD2 codes, service history and driving patterns to predict failures.</description>
 <link>https://autobrainservice.app/blog/predictive-maintenance-car-ai-diagnostics.html</link>
 <guid isPermaLink="true">https://autobrainservice.app/blog/predictive-maintenance-car-ai-diagnostics.html</guid>
 <pubDate>Tue, 25 Aug 2026 00:00:00 +1000</pubDate>
