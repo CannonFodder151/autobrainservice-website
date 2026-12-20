@@ -8,6 +8,10 @@ permissions:
   pull-requests: write
 
 on:
+  # AUT-1506: automerge merges via GITHUB_TOKEN, whose push events do not
+  # trigger workflows. workflow_dispatch lets a deploy be started manually
+  # (or via the Actions API) after such merges.
+  workflow_dispatch:
   push:
     branches:
       - main
@@ -47,7 +51,7 @@ jobs:
           output_location: ""      # static site content is the repo root
 
   build_and_deploy_job:
-    if: github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: [self-hosted, linux, x64, vm2]
     name: Build and Deploy Job
     # App-wide staging quota: serialize uploads (AUT-1350). Job-level so the
