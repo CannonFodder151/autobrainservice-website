@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Car Maintenance Schedule &amp; Vehicle Service History | AutoBrain</title>
+<meta name="description" content="Keep a complete vehicle service history, build a car maintenance schedule and get service reminders for time and kilometres. Track fuel costs, parts and mods — with optional OBD2 live data and AI predictive maintenance.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://autobrainservice.app/maintenance-tracking.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoBrain">
+<meta property="og:title" content="Car Maintenance Schedule &amp; Service History — AutoBrain">
+<meta property="og:description" content="Log every service, set reminders by time and kilometres, and track fuel, parts and costs in one place. AI predictive maintenance available on paid plans.">
+<meta property="og:url" content="https://autobrainservice.app/maintenance-tracking.html">
+<meta property="og:image" content="https://autobrainservice.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="400">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Car Maintenance Schedule &amp; Service History — AutoBrain">
+<meta name="twitter:description" content="A complete vehicle service history, service reminders by time and km, and AI predictive maintenance — with a rule-based fallback when AI is unavailable.">
+<meta name="twitter:image" content="https://autobrainservice.app/assets/og-image.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://autobrainservice.app/maintenance-tracking.html#webpage",
+      "url": "https://autobrainservice.app/maintenance-tracking.html",
+      "name": "AutoBrain Maintenance Tracking & Vehicle Service History",
+      "description": "Track a car maintenance schedule, complete vehicle service history, fuel costs and service reminders in AutoBrain.",
+      "isPartOf": { "@type": "WebSite", "name": "AutoBrain", "url": "https://autobrainservice.app/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://autobrainservice.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://autobrainservice.app/features.html" },
+        { "@type": "ListItem", "position": 3, "name": "Maintenance Tracking", "item": "https://autobrainservice.app/maintenance-tracking.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I track a car maintenance schedule in AutoBrain?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Add your vehicle, then log each service with its date, odometer reading and cost. AutoBrain keeps that as your vehicle service history and reminders cover both time and kilometres so upcoming work is not missed." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an OBD2 adapter for maintenance tracking?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Service history, fuel tracking, parts and logbook tracking work without any hardware. An optional $15–$40 ELM327 adapter adds live OBD2 data and supports AI predictions on paid plans." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which plans include AI predictive maintenance?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AI features are enabled on the Enthusiast plan ($5.90/month or $59/year) and Garage plan ($11.90/month or $119/year). The Free hosted tier covers service, fuel, logbook and parts tracking for one vehicle without AI. Self-hosted instances get the full feature set free under the MIT licence." }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to predictive maintenance when the AI service is unavailable?",
+          "acceptedAnswer": { "@type": "Answer", "text": "AutoBrain uses deterministic, rule-based fallbacks so diagnostics and predictions stay available even when the AI model is unreachable." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I keep DIY and mechanic service records in the same history?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Log both DIY servicing and workshop visits with dates, mileage and costs in one service history per vehicle." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export my vehicle service history?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. AutoBrain supports CSV and JSON exports of your data, and self-hosting gives you the full database on your own infrastructure." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en-AU" href="https://autobrainservice.app/maintenance-tracking.html">
+<link rel="alternate" hreflang="x-default" href="https://autobrainservice.app/maintenance-tracking.html">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="brand u-inherit" aria-label="AutoBrain home">
+      <img src="assets/logo.png" alt="AutoBrain logo" width="38" height="38">
+      <span><span class="a">Auto</span><span class="b">Brain</span></span>
+    </a>
+    <ul>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="selfhost.html">Self-Host</a></li>
+      <li><a href="hosted.html">Plans</a></li>
+      <li><a href="car-clubs.html">Car Clubs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="nav-more">
+        <button class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false">More &#9662;</button>
+        <ul class="more-menu">
+          <li><a href="car-diagnostics.html">Diagnostics Guide</a></li>
+          <li><a href="ha-coming-soon.html">HA Integration</a></li>
+          <li><a href="rego-status.html">Rego Status</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="ai-data.html">AI &amp; your data</a></li>
+        </ul>
+      </li>
+      <li><a class="cta nav-cta" href="https://demo.autobrainservice.app">Live Demo</a></li>
+      <li><a class="cta nav-cta" href="https://autobrain.square.site/shop/merch-autobrain/3XXP3MDFGSADEHZYG3GIT6D6" rel="noopener" target="_blank">🛍️ Merch</a></li>
+      <li class="nav-theme"><button class="theme-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle light/dark theme">🌙</button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<section class="page">
+  <div class="container">
+    <h1><span class="b">Maintenance Tracking</span> — car maintenance schedule &amp; service history</h1>
+    <p class="lead">Log every service, fill-up and repair so you always know what's been done and what's due next. AutoBrain keeps a complete vehicle service history and reminders for both time and kilometres, then adds optional OBD2 live data and AI predictive maintenance.</p>
+    <div class="u-flex-center">
+      <a class="cta" href="https://hosted.autobrainservice.app">Try AutoBrain free</a>
+      <a class="cta-outline" href="hosted.html">Compare plans</a>
+    </div>
+
+    <div class="grid">
+      <div class="card"><span class="icon">📋</span><h3>Complete vehicle service history</h3><p>Record every service with date, odometer reading, what was done and what it cost. Keep DIY jobs and workshop visits in the same timeline for each vehicle.</p></div>
+      <div class="card"><span class="icon">🔔</span><h3>Service reminders — time &amp; kilometres</h3><p>Maintenance schedules are usually defined by months and kilometres. AutoBrain reminders cover both, and paid plans add AI-assisted predictions from your vehicle data.</p></div>
+      <div class="card"><span class="icon">🧠</span><h3>AI predictive maintenance</h3><p>On Enthusiast and Garage plans, AutoBrain uses AI to flag likely upcoming maintenance before a fault code appears. Deterministic rule-based fallbacks keep working even when the AI model is unreachable.</p></div>
+      <div class="card"><span class="icon">⛽</span><h3>Fuel &amp; running cost tracking</h3><p>Log fill-ups and see fuel economy in L/100km and cost per kilometre, alongside service spend — so your car maintenance schedule is based on real running costs.</p></div>
+      <div class="card"><span class="icon">📟</span><h3>Optional OBD2 live data</h3><p>Add a $15–$40 ELM327 adapter for live OBD2 data. It's optional — service history, fuel logging and reminders work without any hardware.</p></div>
+      <div class="card"><span class="icon">🧾</span><h3>Receipts, parts &amp; mods</h3><p>Scan receipts and parts, keep an inventory of what you've bought, and document modifications with photos, costs and install dates.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="u-py-56">
+  <div class="container">
+    <h2>How maintenance tracking fits in</h2>
+    <p class="lead">A maintenance schedule only helps if the history behind it is accurate. AutoBrain connects your <a href="vehicle-health-score.html">Vehicle Health Score</a>, fuel records, service log and diagnostics on one vehicle record.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="tier-tag">Free</div>
+        <h3>1 vehicle, core tracking</h3>
+        <p>Fuel, services, logbook and parts tracking, plus CSV/JSON exports. AI features and rego lookup are disabled on the Free hosted tier.</p>
+      </div>
+      <div class="card popular">
+        <div class="tier-tag">Enthusiast · $5.90/mo</div>
+        <h3>All AI features, 1 vehicle</h3>
+        <p>AI predictive maintenance, full OBD2 analysis, Rego Status and rego lookup. $59/year gets two months free; monthly plans include a 7-day free trial.</p>
+      </div>
+      <div class="card popular">
+        <div class="tier-tag">Garage · $11.90/mo</div>
+        <h3>Everything, up to 5 vehicles</h3>
+        <p>Everything in Enthusiast across 5 vehicles, with priority support. $119/year gets two months free.</p>
+      </div>
+    </div>
+    <p class="u-center-muted">Prefer your own server? <a href="selfhost.html">Self-hosted AutoBrain</a> is MIT-licensed, free forever, with the full feature set.</p>
+  </div>
+</section>
+
+<section class="u-py-56">
+  <div class="container">
+    <h2>Go deeper</h2>
+    <div class="grid">
+      <a href="blog/best-car-maintenance-app-australia-2026.html" class="card u-center-inherit">
+        <span class="icon">🇦🇺</span><h3>Best car maintenance app in Australia</h3>
+        <p>How AutoBrain compares for Australian drivers.</p>
+      </a>
+      <a href="blog/predictive-maintenance-car-ai-diagnostics.html" class="card u-center-inherit">
+        <span class="icon">🔮</span><h3>Predictive maintenance &amp; AI diagnostics</h3>
+        <p>How early warnings from vehicle data work.</p>
+      </a>
+      <a href="vs-maintenance-trackers.html" class="card u-center-inherit">
+        <span class="icon">⚖️</span><h3>AutoBrain vs maintenance trackers</h3>
+        <p>Compare with myCARFAX, Drivvo, Fuelly and more.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="u-py-56">
+  <div class="container">
+    <h2>Maintenance Tracking <span class="b">FAQ</span></h2>
+    <div class="faq">
+      <details open>
+        <summary>How do I track a car maintenance schedule in AutoBrain?</summary>
+        <p>Add your vehicle, then log each service with its date, odometer reading and cost. AutoBrain keeps that as your vehicle service history and reminders cover both time and kilometres so upcoming work is not missed.</p>
+      </details>
+      <details>
+        <summary>Do I need an OBD2 adapter for maintenance tracking?</summary>
+        <p>No. Service history, fuel tracking, parts and logbook tracking work without any hardware. An optional <strong>$15–$40 ELM327</strong> adapter adds live OBD2 data and supports AI predictions on paid plans.</p>
+      </details>
+      <details>
+        <summary>Which plans include AI predictive maintenance?</summary>
+        <p>AI features are enabled on <strong>Enthusiast ($5.90/month or $59/year)</strong> and <strong>Garage ($11.90/month or $119/year)</strong>. The Free hosted tier covers service, fuel, logbook and parts tracking for one vehicle without AI. Self-hosted instances get the full feature set free under the MIT licence.</p>
+      </details>
+      <details>
+        <summary>What happens when the AI service is unavailable?</summary>
+        <p>AutoBrain uses deterministic, rule-based fallbacks so diagnostics and predictions stay available even when the AI model is unreachable.</p>
+      </details>
+      <details>
+        <summary>Can I keep DIY and mechanic service records together?</summary>
+        <p>Yes. Log both DIY servicing and workshop visits with dates, mileage and costs in one service history per vehicle.</p>
+      </details>
+      <details>
+        <summary>Can I export my vehicle service history?</summary>
+        <p>Yes. AutoBrain supports CSV and JSON exports of your data, and self-hosting gives you the full database on your own infrastructure.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="u-py-56" id="start">
+  <div class="container">
+    <h2>Start your <span class="b">maintenance log</span> today</h2>
+    <p class="lead">Try any paid plan free for 7 days. Cancel before the trial ends and you won't be charged.</p>
+    <div class="u-center">
+      <a class="cta" href="https://hosted.autobrainservice.app">Start 7-day free trial</a>
+    </div>
+    <p class="u-center-muted">Also see <a href="rego-status.html">Rego Status</a> and <a href="vehicle-health-score.html">Vehicle Health Score</a>.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>© 2026 <span class="glow">AutoBrain</span> — a product of Perfection IT Services · ABN 25 839 782 423 · MIT-licensed open-source platform</div>
+    <div><a href="privacy.html">Privacy</a> · <a href="ai-data.html">AI &amp; your data</a> · <a href="about.html">About</a> · <a href="changelog.html">Changelog</a> · <a href="blog.html">Blog</a> · <a href="mailto:sales@autobrainservice.app">Contact</a> · <a href="https://github.com/CannonFodder151/autobrain">GitHub</a> · <a href="https://www.facebook.com/people/AutoBrain/61593071546666/" rel="noopener">Facebook</a></div>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+
