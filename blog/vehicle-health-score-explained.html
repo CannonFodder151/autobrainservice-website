@@ -7,7 +7,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vehicle Health Score Explained — Your Car's 0–100 Health</title>
-<meta name="description" content="How AutoBrain's Vehicle Health Score works: OBD2 data, service history, driving patterns & AI into a real-time 0–100 rating. Free tier available.">
+<meta name="description" content="How AutoBrain's Vehicle Health Score works: diagnostics, service records, fuel efficiency, OBD-II codes and parts inventory into a 0–100 rating.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#050505">
 <link rel="canonical" href="https://autobrainservice.app/blog/vehicle-health-score-explained.html">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="AutoBrain">
 <meta property="og:title" content="Vehicle Health Score Explained — Your Car's 0–100 Health Rating">
-<meta property="og:description" content="One number that tells you how healthy your car really is. AutoBrain analyses OBD2 live data, service records and driving patterns to generate a real-time Vehicle Health Score with trend tracking.">
+<meta property="og:description" content="One number that tells you how healthy your car really is. AutoBrain scores diagnostics, service records, fuel efficiency, OBD-II codes and parts inventory.">
 <meta property="og:url" content="https://autobrainservice.app/blog/vehicle-health-score-explained.html">
 <meta property="og:image" content="https://autobrainservice.app/assets/blog/og/vehicle-health-score-explained.png">
 <meta property="og:image:width" content="1200">
@@ -26,7 +26,7 @@
 <meta property="article:section" content="Features">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vehicle Health Score Explained — AutoBrain">
-<meta name="twitter:description" content="Your car's health in one number. OBD2 + service history + AI = real-time 0–100 Vehicle Health Score with trend alerts.">
+<meta name="twitter:description" content="Your car's health in one number. Diagnostics, services, fuel efficiency, OBD-II codes and parts inventory into a 0–100 Vehicle Health Score.">
 <meta name="twitter:image" content="https://autobrainservice.app/assets/blog/og/vehicle-health-score-explained.png">
 <script type="application/ld+json>
 {
@@ -37,7 +37,7 @@
       "inLanguage": "en-AU",
       "headline": "Vehicle Health Score Explained — Your Car's 0–100 Health Rating",
       "articleSection": "Features",
-      "description": "How AutoBrain's Vehicle Health Score works: OBD2 data, service history, driving patterns and AI analysis combined into one real-time 0–100 rating. Free tier available.",
+      "description": "How AutoBrain's Vehicle Health Score works: diagnostics, service records, fuel efficiency, OBD-II codes and parts inventory combined into a 0–100 rating.",
       "author": {
         "@type": "Person",
         "@id": "https://autobrainservice.app/#nathan",
@@ -96,32 +96,32 @@
         {
           "@type": "Question",
           "name": "What is the Vehicle Health Score?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The Vehicle Health Score is a single 0–100 rating that summarises your car's overall condition. It combines OBD2 live sensor data, service history completeness, driving pattern analysis, and AI trend detection into one number you can track over time. A score of 90+ means excellent health; below 60 suggests attention needed." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The Vehicle Health Score is a single 0–100 rating that summarises your car's overall condition. It combines diagnostic history, service records, fuel efficiency, OBD-II fault codes and parts inventory health into one number with a label: excellent, good, fair, poor or critical." }
         },
         {
           "@type": "Question",
           "name": "How is the Vehicle Health Score calculated?",
-          "acceptedAnswer": { "@type": "Answer", "text": "AutoBrain weights four pillars: (1) OBD2 sensor trends — coolant temp, O2 voltage, fuel trims, battery voltage; (2) Service history — recency and completeness of oil, filters, brakes, fluids; (3) Driving patterns — trip length, cold starts, load factor, idle time; (4) AI anomaly detection — early warning signs from fault code history and sensor drift. The deterministic fallback computes a rule-based score when the AI model is unreachable." }
+          "acceptedAnswer": { "@type": "Answer", "text": "AutoBrain scores five components: diagnostics (up to 25 points), maintenance / service records (25), fuel efficiency (25), OBD-II fault codes (15) and parts inventory health (10). The deterministic rule-based fallback also considers mileage, vehicle age, accident count, tyre tread, brake pad thickness, battery health, fluid levels, check-engine status and recalls. When an AI model is reachable it can enrich the result; the rule-based score works without it." }
         },
         {
           "@type": "Question",
           "name": "Do I need an OBD2 adapter for the Vehicle Health Score?",
-          "acceptedAnswer": { "@type": "Answer", "text": "You get a baseline score from service history and driving patterns alone. Adding a $15–$40 ELM327 Bluetooth adapter unlocks live OBD2 data for a much more accurate, real-time score with component-level breakdowns and trend alerts." }
+          "acceptedAnswer": { "@type": "Answer", "text": "No hardware is required — the score works from your service records, fuel data, diagnostics and manually entered OBD-II codes. Live OBD2 data is planned for the AutoBrain OBD2 adapter (in development); generic ELM327 adapters are not supported." }
         },
         {
           "@type": "Question",
           "name": "Is the Vehicle Health Score free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The free hosted tier includes a basic health score using service history and driving patterns. Full OBD2 live analysis, AI trend detection, component breakdowns, and trend alerts require the Enthusiast plan ($5.90/month or $59/year) or Garage plan ($11.90/month or $119/year). Self-hosted instances get the full feature set free." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The deterministic health score is available without AI. AI-assisted analysis requires the Enthusiast plan ($5.90/month) or Garage plan ($11.90/month). Self-hosted instances get the full feature set free." }
         },
         {
           "@type": "Question",
           "name": "Does it work on older cars?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Any Australian OBD2-compliant vehicle (built after 2006) works. Older cars with fewer sensors still get a meaningful score from service history, driving patterns, and the sensors that are available (coolant temp, RPM, battery voltage, fuel trims)." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Any vehicle can get a score from its service records, fuel efficiency, diagnostic history and OBD-II codes — no special hardware is required." }
         },
         {
           "@type": "Question",
           "name": "How often does the score update?",
-          "acceptedAnswer": { "@type": "Answer", "text": "With an OBD2 adapter connected, the score recalculates after every drive. Without hardware, it updates when you log a service, fuel fill-up, or trip. You also get a weekly summary notification with the trend direction." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The score is calculated from your current vehicle records — diagnostics, services, fuel fill-ups, OBD-II codes and parts inventory — whenever it is requested." }
         }
       ]
     }
@@ -174,108 +174,67 @@
     <article class="article">
       <h1 class="u-post-title">Vehicle Health Score Explained — <span class="b">Your Car's 0–100 Health Rating</span></h1>
       <p class="meta">AutoBrain Team · 27 November 2026 · Features · 8 min read</p>
-      <p class="lead">One number that tells you how healthy your car really is. AutoBrain analyses OBD2 live data, service records and driving patterns to generate a real-time Vehicle Health Score with trend tracking — and it works even when the AI is down.</p>
+      <p class="lead">One number that tells you how healthy your car really is. AutoBrain scores diagnostics, service records, fuel efficiency, OBD-II fault codes and parts inventory into a 0–100 rating — and the rule-based score works even when AI is down.</p>
 
       <h2>Why a single score matters</h2>
-      <p>Your car generates thousands of data points every drive: coolant temperature, O2 sensor voltage, fuel trims, battery voltage, RPM stability, intake air temperature. Add your service history (when you last changed oil, brakes, coolant, filters) and your driving patterns (short trips vs highway, cold starts, load, idle time). That's a lot to keep in your head.</p>
-      <p>The Vehicle Health Score distills all of it into one 0–100 number you can glance at and understand instantly. Track it week to week. Get alerted when it drops. Know exactly which system is dragging it down.</p>
+      <p>Your car's condition is spread across service history (when you last changed oil, brakes, coolant, filters), fuel fill-ups, diagnostic records and any OBD-II fault codes. That's a lot to keep in your head.</p>
+      <p>The Vehicle Health Score distills all of it into one 0–100 number you can glance at and understand instantly, with a label: excellent, good, fair, poor or critical. Know exactly which area is dragging it down.</p>
 
-      <h2>The four pillars</h2>
-      <p>AutoBrain doesn't guess. The score is computed from four measurable pillars, each weighted by its impact on real-world reliability:</p>
+      <h2>Five components, one score</h2>
+      <p>AutoBrain doesn't guess. The score is computed from five measurable components, each weighted by its impact on real-world reliability:</p>
 
-      <h3>1. OBD2 live sensor trends (35% weight)</h3>
-      <p>With an ELM327 adapter connected, AutoBrain reads your car's live data every drive and tracks trends, not just snapshots:</p>
-      <ul>
-        <li><strong>Coolant temperature</strong> — creeping up 2°C/month? Thermostat or water pump wearing out.</li>
-        <li><strong>O2 sensor voltage</strong> — slow decline? Sensor aging, will trigger P013x/P015x codes soon.</li>
-        <li><strong>Short/long-term fuel trims</strong> — drifting lean or rich? Vacuum leak, injector, or MAF issue developing.</li>
-        <li><strong>Battery resting voltage</strong> — below 12.4V consistently? Battery sulphating, 4+ years old.</li>
-        <li><strong>RPM stability at idle</strong> — increasing variance? Idle air control, vacuum leak, or misfire brewing.</li>
-        <li><strong>Intake air temperature</strong> — running hot? Intercooler efficiency, intake tract issue.</li>
-      </ul>
-      <p>Each sensor gets a sub-score. The trend (improving/stable/declining) matters more than the absolute value.</p>
+      <h3>1. Diagnostics (up to 25 points)</h3>
+      <p>Your diagnostic history — open and resolved issues recorded against the vehicle.</p>
 
-      <h3>2. Service history completeness (25% weight)</h3>
-      <p>AutoBrain knows the manufacturer schedule for your specific make/model/year. It checks:</p>
-      <ul>
-        <li>Engine oil & filter — interval and oil grade compliance</li>
-        <li>Brake fluid — 2-year hygroscopic replacement cycle</li>
-        <li>Coolant — 5-year/100,000km or 10-year/200,000km per spec</li>
-        <li>Transmission fluid — often overlooked, critical for longevity</li>
-        <li>Spark plugs — 60,000–120,000km depending on type</li>
-        <li>Timing belt/chain — the catastrophic failure item</li>
-        <li>Tyre rotations — even wear extends life 20–30%</li>
-        <li>Cabin & engine air filters — airflow = efficiency</li>
-      </ul>
-      <p>A complete, on-time service history adds points. Overdue items subtract proportionally to their risk.</p>
+      <h3>2. Maintenance (up to 25 points)</h3>
+      <p>Service records logged for the vehicle — recency and completeness of scheduled maintenance.</p>
 
-      <h3>3. Driving pattern analysis (20% weight)</h3>
-      <p>How you drive changes how fast components wear. AutoBrain analyses:</p>
-      <ul>
-        <li><strong>Trip length distribution</strong> — lots of sub-5km trips? Battery never fully recharges, oil dilution, exhaust condensation.</li>
-        <li><strong>Cold start frequency</strong> — each cold start = 80% of engine wear. High frequency accelerates everything.</li>
-        <li><strong>Engine load factor</strong> — towing, heavy acceleration, hill climbing = higher cylinder pressure = faster wear.</li>
-        <li><strong>Idle time</strong> — excessive idling wastes fuel, cooks oil, builds carbon.</li>
-        <li><strong>Highway vs city ratio</strong> — highway is gentler on brakes, transmission, engine (steady load).</li>
-      </ul>
-      <p>Your driving pattern adjusts the service intervals dynamically. A city driver doing short trips needs oil changes more often than a highway cruiser.</p>
+      <h3>3. Fuel efficiency (up to 25 points)</h3>
+      <p>Fuel efficiency from your fill-up history — how your real-world consumption tracks over time.</p>
 
-      <h3>4. AI anomaly detection (20% weight)</h3>
-      <p>This is where the AI model adds value when reachable. It looks for patterns humans miss:</p>
-      <ul>
-        <li>Intermittent fault codes that come and go (early warning of connector, sensor, or harness issues)</li>
-        <li>Cross-system correlations (coolant temp rising + fuel trim leaning = head gasket starting to weep)</li>
-        <li>Seasonal drift patterns (battery voltage drops every winter, but this year it's lower)</li>
-        <li>Post-service anomalies (code appears right after a service — maybe a connector wasn't seated)</li>
-      </ul>
-      <p><strong>Critical:</strong> The deterministic fallback computes a complete rule-based score using pillars 1–3 plus rule-based anomaly detection (threshold crossings, interval overruns, pattern heuristics). The AI only enriches the score. If the AI is down, your score keeps updating with full utility.</p>
+      <h3>4. OBD-II codes (up to 15 points)</h3>
+      <p>Fault codes recorded against the vehicle, whether read from the app or entered manually.</p>
 
-      <h2>Component-level breakdown</h2>
-      <p>The overall score expands into seven sub-scores so you're never guessing:</p>
+      <h3>5. Parts inventory (up to 10 points)</h3>
+      <p>Parts inventory health — parts recorded as fitted, due or overdue for replacement.</p>
+
+      <p><strong>Deterministic fallback:</strong> When the score is computed without AI, the rule-based path considers mileage, vehicle age, accident count, service records, tyre tread, brake pad thickness, battery health, fluid levels, check-engine status and recalls. The AI model only enriches the score when reachable.</p>
+
+      <h2>Score breakdown</h2>
+      <p>The overall score expands into five components so you know which area needs attention:</p>
       <table>
-        <thead><tr><th>Sub-score</th><th>What it tracks</th></tr></thead>
+        <thead><tr><th>Component</th><th>What it tracks</th><th>Points</th></tr></thead>
         <tbody>
-          <tr><td><strong>Engine</strong></td><td>Compression trends, misfire history, oil condition, timing</td></tr>
-          <tr><td><strong>Transmission</strong></td><td>Fluid health, shift quality indicators, torque converter</td></tr>
-          <tr><td><strong>Brakes</strong></td><td>Pad wear estimate from stop patterns, fluid age, rotor condition</td></tr>
-          <tr><td><strong>Battery</strong></td><td>Resting voltage, cranking voltage, charge acceptance, age</td></tr>
-          <tr><td><strong>Cooling</strong></td><td>Thermostat behaviour, fan operation, coolant concentration</td></tr>
-          <tr><td><strong>Fuel System</strong></td><td>Injector health, pump pressure trends, filter status</td></tr>
-          <tr><td><strong>Tyres</strong></td><td>Rotation schedule, pressure trends, alignment indicators</td></tr>
+          <tr><td><strong>Diagnostics</strong></td><td>Open and resolved diagnostic issues recorded against the vehicle</td><td>25</td></tr>
+          <tr><td><strong>Maintenance</strong></td><td>Recency and completeness of logged service records</td><td>25</td></tr>
+          <tr><td><strong>Fuel efficiency</strong></td><td>Real-world consumption from your fuel fill-up history</td><td>25</td></tr>
+          <tr><td><strong>OBD-II codes</strong></td><td>Fault codes recorded or entered against the vehicle</td><td>15</td></tr>
+          <tr><td><strong>Parts inventory</strong></td><td>Parts recorded as fitted, due or overdue for replacement</td><td>10</td></tr>
         </tbody>
       </table>
-      <p>Tap any sub-score to see the specific sensor trends, overdue services, or driving factors behind the rating.</p>
+      <p>The response also includes alerts, signals, a confidence score and the model used (rule-based or rule-based + AI).</p>
 
-      <h2>Real example: Melissa's 2018 Mazda CX-5</h2>
-      <p>Melissa drives a 2018 Mazda CX-5 diesel in Melbourne. She connected a $25 ELM327 adapter three months ago. Her Vehicle Health Score started at 87.</p>
-      <ul>
-        <li><strong>Week 2:</strong> Score dipped to 82. Coolant temp trend showed +1.5°C/month. Sub-score: Cooling 65.</li>
-        <li><strong>Week 4:</strong> Score 78. Cooling sub-score 58. AI flagged "thermostat stuck open pattern — coolant reaches operating temp 15% slower than baseline."</li>
-        <li><strong>Week 6:</strong> Melissa booked a service. Mechanic confirmed stuck-open thermostat. $280 repair.</li>
-        <li><strong>Week 7:</strong> Post-repair score 92. Cooling sub-score 95. Trend reversed.</li>
-      </ul>
-      <p>Without the score, she'd have waited for the temperature gauge to climb — risking overheating and a head gasket. The early catch saved ~$2,500.</p>
+      <h2>What a score looks like in practice</h2>
+      <p>A car with a complete service history, steady fuel efficiency, no open diagnostics and no outstanding fault codes scores well. Overdue services, unresolved diagnostics or recurring fault codes lower the relevant component — showing you where to look next instead of guessing.</p>
+      <p>Because the score is calculated from your records, it updates whenever you log a service, fuel fill-up, diagnostic or OBD-II code. No OBD2 adapter is required.</p>
 
       <h2>Deterministic-first: works when AI is down</h2>
-      <p>This is the AutoBrain difference. Every feature runs on a rule-based path first. The Vehicle Health Score's deterministic engine:</p>
+      <p>This is the AutoBrain difference. Every feature runs on a rule-based path first. The Vehicle Health Score's deterministic fallback:</p>
       <ul>
-        <li>Applies manufacturer service intervals to your logged history</li>
-        <li>Checks OBD2 sensors against engineering thresholds (not ML predictions)</li>
-        <li>Evaluates driving patterns against heuristics (short trips = battery stress, etc.)</li>
-        <li>Flags rule-based anomalies (code recurrence, interval overruns, threshold crossings)</li>
+        <li>Computes the score from diagnostics, maintenance, fuel efficiency, OBD-II codes and parts inventory</li>
+        <li>Considers mileage, vehicle age, accident count, tyre tread, brake pad thickness, battery health, fluid levels, check-engine status and recalls</li>
+        <li>Returns alerts, signals and a confidence value alongside the 0–100 rating</li>
       </ul>
-      <p>The AI model only adds: "this pattern looks like the 500 similar cases where a thermostat failed within 2,000km." If the model is unreachable, you still get the rule-based score with trend direction and component breakdown. No blank screens. No "try again later."</p>
+      <p>The AI model only enriches the score when reachable. If the model is down, you still get the rule-based score and breakdown. No blank screens. No "try again later."</p>
 
       <h2>Plans: what you get on each tier</h2>
       <table>
         <thead><tr><th>Feature</th><th>Free</th><th>Enthusiast ($5.90/mo)</th><th>Garage ($11.90/mo)</th><th>Self-Hosted</th></tr></thead>
         <tbody>
-          <tr><td>Baseline score (service history + driving)</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>OBD2 live sensor analysis</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>Component sub-scores (7 systems)</td><td>❌</td><td>✅</td><td>✅</td><td>✅</td></tr>
-          <tr><td>AI anomaly enrichment</td><td>❌</td><td>✅</td><td>✅</td><td>✅*</td></tr>
-          <tr><td>Weekly trend alerts</td><td>Email only</td><td>Push + email</td><td>Push + email</td><td>Push + email</td></tr>
-          <tr><td>Score history & charts</td><td>4 weeks</td><td>Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr>
+          <tr><td>Deterministic health score</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>Five-component breakdown</td><td>✅</td><td>✅</td><td>✅</td><td>✅</td></tr>
+          <tr><td>AI-assisted analysis</td><td>❌</td><td>✅</td><td>✅</td><td>✅*</td></tr>
+          <tr><td>Up to 5 vehicles</td><td>❌</td><td>❌ (1 vehicle)</td><td>✅</td><td>✅</td></tr>
         </tbody>
       </table>
       <p><em>*Self-hosted: wire your own AI router or run deterministic-only.</em></p>
@@ -285,35 +244,35 @@
         <li><strong>Sign up free</strong> at <a href="https://hosted.autobrainservice.app">hosted.autobrainservice.app</a> or <a href="../selfhost.html">self-host</a> on your own VPS.</li>
         <li><strong>Add your vehicle</strong> — rego lookup auto-fills VIN, make, model, year.</li>
         <li><strong>Log your service history</strong> — even approximate dates help. CSV import available.</li>
-        <li><strong>Optional: add OBD2 adapter</strong> — $15–$40 ELM327 Bluetooth. Pair in the app.</li>
-        <li><strong>Drive.</strong> The score builds over 2–4 weeks of data. You'll get your first weekly summary email.</li>
+        <li><strong>Log fuel fill-ups and any OBD-II codes</strong> — enter codes manually; no adapter is required.</li>
+        <li><strong>View your score</strong> — it's calculated from your current vehicle records whenever requested.</li>
       </ol>
 
       <h2>Frequently asked questions</h2>
       <div class="faq">
         <details>
           <summary>What is the Vehicle Health Score?</summary>
-          <p>The Vehicle Health Score is a single 0–100 rating that summarises your car's overall condition. It combines OBD2 live sensor data, service history completeness, driving pattern analysis, and AI trend detection into one number you can track over time. A score of 90+ means excellent health; below 60 suggests attention needed.</p>
+          <p>The Vehicle Health Score is a single 0–100 rating that summarises your car's overall condition. It combines diagnostic history, service records, fuel efficiency, OBD-II fault codes and parts inventory health into one number with a label: excellent, good, fair, poor or critical.</p>
         </details>
         <details>
           <summary>How is the Vehicle Health Score calculated?</summary>
-          <p>AutoBrain weights four pillars: (1) OBD2 sensor trends — coolant temp, O2 voltage, fuel trims, battery voltage; (2) Service history — recency and completeness of oil, filters, brakes, fluids; (3) Driving patterns — trip length, cold starts, load factor, idle time; (4) AI anomaly detection — early warning signs from fault code history and sensor drift. The deterministic fallback computes a rule-based score when the AI model is unreachable.</p>
+          <p>AutoBrain scores five components: diagnostics (up to 25 points), maintenance / service records (25), fuel efficiency (25), OBD-II fault codes (15) and parts inventory health (10). The deterministic rule-based fallback also considers mileage, vehicle age, accident count, tyre tread, brake pad thickness, battery health, fluid levels, check-engine status and recalls. When an AI model is reachable it can enrich the result; the rule-based score works without it.</p>
         </details>
         <details>
           <summary>Do I need an OBD2 adapter for the Vehicle Health Score?</summary>
-          <p>You get a baseline score from service history and driving patterns alone. Adding a $15–$40 ELM327 Bluetooth adapter unlocks live OBD2 data for a much more accurate, real-time score with component-level breakdowns and trend alerts.</p>
+          <p>No hardware is required — the score works from your service records, fuel data, diagnostics and manually entered OBD-II codes. Live OBD2 data is planned for the AutoBrain OBD2 adapter (in development); generic ELM327 adapters are not supported.</p>
         </details>
         <details>
           <summary>Is the Vehicle Health Score free?</summary>
-          <p>The free hosted tier includes a basic health score using service history and driving patterns. Full OBD2 live analysis, AI trend detection, component breakdowns, and trend alerts require the Enthusiast plan ($5.90/month or $59/year) or Garage plan ($11.90/month or $119/year). Self-hosted instances get the full feature set free.</p>
+          <p>The deterministic health score is available without AI. AI-assisted analysis requires the Enthusiast plan ($5.90/month) or Garage plan ($11.90/month). Self-hosted instances get the full feature set free.</p>
         </details>
         <details>
           <summary>Does it work on older cars?</summary>
-          <p>Yes. Any Australian OBD2-compliant vehicle (built after 2006) works. Older cars with fewer sensors still get a meaningful score from service history, driving patterns, and the sensors that are available (coolant temp, RPM, battery voltage, fuel trims).</p>
+          <p>Yes. Any vehicle can get a score from its service records, fuel efficiency, diagnostic history and OBD-II codes — no special hardware is required.</p>
         </details>
         <details>
           <summary>How often does the score update?</summary>
-          <p>With an OBD2 adapter connected, the score recalculates after every drive. Without hardware, it updates when you log a service, fuel fill-up, or trip. You also get a weekly summary notification with the trend direction.</p>
+          <p>The score is calculated from your current vehicle records — diagnostics, services, fuel fill-ups, OBD-II codes and parts inventory — whenever it is requested.</p>
         </details>
       </div>
 

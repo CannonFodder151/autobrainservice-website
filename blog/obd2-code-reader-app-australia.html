@@ -37,7 +37,7 @@
    "inLanguage": "en-AU",
    "headline": "OBD2 Code Reader App Australia \u2014 Free Car Diagnostic Tool",
    "articleSection": "Diagnostics",
-   "description": "Free OBD2 code reader app for Australia \u2014 scan check engine light codes, get plain-English explanations and repair cost estimates. Works with any ELM327 adapter.",
+   "description": "Free OBD2 code lookup for Australia \u2014 enter or paste a check engine light code, get plain-English explanations and Australian repair cost estimates.",
    "author": {
    "@type": "Person",
    "@id": "https://autobrainservice.app/#nathan",
@@ -75,7 +75,7 @@
      "name": "Do I need a special adapter to read OBD2 codes?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Yes — you need an ELM327-compatible Bluetooth or USB adapter that plugs into your car's OBD2 port. These cost $15–$40 AUD online. Once paired with your phone, an OBD2 app like AutoBrain can read and explain every code in plain English."
+      "text": "To scan codes directly from most cars with a generic scanner app, yes — an ELM327-compatible Bluetooth or USB adapter plugs into your car's OBD2 port ($15–$40 AUD). Note: AutoBrain does not support generic ELM327 adapters. You can paste the code manually into AutoBrain for a plain-English explanation and Australian repair cost estimate; a custom AutoBrain OBD2 adapter is in development."
      }
     },
     {
@@ -99,7 +99,7 @@
      "name": "Is AutoBrain's OBD2 reader free?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "AutoBrain offers a free tier that includes basic OBD2 code reading and plain-English explanations. Paid plans add AI-powered diagnostics, predictive fault analysis, and automatic service log entries when you scan codes."
+      "text": "AutoBrain's free hosted tier covers fuel, service, logbook and parts tracking for one vehicle. AI diagnostics, predictive maintenance and Vehicle Health Score are on paid plans; self-hosted AutoBrain is free with the full feature set. A custom AutoBrain OBD2 adapter is in development."
      }
     }
    ]
@@ -175,7 +175,7 @@
     <article class="article">
       <h1 class="u-post-title">OBD2 Code Reader App <span class="b">Australia</span></h1>
       <p class="meta">AutoBrain Team · 25 August 2026 · Diagnostics</p>
-      <p class="lead">Your check engine light is on. Before you panic — or pay a workshop $150 just to tell you what the code means — grab your phone and an OBD2 adapter.</p>
+      <p class="lead">Your check engine light is on. Before you panic — or pay a workshop $150 just to tell you what the code means — grab the code with an OBD2 reader, then get a plain-English explanation and Australian repair cost estimate.</p>
 
       <h2>What is an OBD2 code reader?</h2>
       <p>Every car sold in Australia since 2006 has an OBD2 port — a 16-pin diagnostic socket usually hidden under the dashboard. A Bluetooth ELM327 adapter (about $15–$40 AUD on Amazon AU or eBay) plugs into that port and talks to your car's engine computer. An OBD2 code reader app on your phone then reads the diagnostic trouble codes (DTCs) stored by the ECU.</p>
@@ -183,11 +183,11 @@
 
       <h2>How to read OBD2 codes on your phone</h2>
       <ol>
-        <li><strong>Get an ELM327 adapter.</strong> Bluetooth or USB — both work. For Android, Bluetooth is easiest. For iPhone, a Lightning or USB-C ELM327 adapter works with iOS.</li>
+        <li><strong>Get an ELM327 adapter.</strong> For a generic scanner app, Bluetooth or USB adapters both work. For Android, Bluetooth is easiest. For iPhone, a Lightning or USB-C ELM327 adapter works with iOS.</li>
         <li><strong>Plug it in.</strong> Find the OBD2 port (usually under the steering column, sometimes behind a small panel). Push the adapter in until it clicks.</li>
-        <li><strong>Pair with your phone.</strong> Open Bluetooth settings, find the ELM327 device, and pair. Some adapters have a PIN (usually 1234 or 0000).</li>
-        <li><strong>Open AutoBrain.</strong> Go to the Diagnostics section, tap "Scan Codes." The app connects to the adapter, queries the ECU, and shows every stored code.</li>
-        <li><strong>Read the explanation.</strong> AutoBrain doesn't just show "P0300" — it tells you in plain English what the code means, what likely caused it, how serious it is, and what the repair typically costs in Australia.</li>
+        <li><strong>Pair with your phone and scan.</strong> Open Bluetooth settings, pair the adapter (PIN is usually 1234 or 0000), then scan with a compatible reader app such as Torque Pro or Car Scanner. AutoBrain does not support generic ELM327 adapters.</li>
+        <li><strong>Enter the code in AutoBrain.</strong> Open AutoBrain → Diagnostics and type or paste the code, e.g. P0300.</li>
+        <li><strong>Read the explanation.</strong> AutoBrain tells you in plain English what the code means, what likely caused it, how serious it is, and what the repair typically costs in Australia.</li>
       </ol>
 
       <h2>The most common OBD2 codes in Australia</h2>
@@ -200,24 +200,25 @@
         <li><strong>P0128 — Coolant Thermostat Below Thermostat Regulating Temperature.</strong> The engine isn't reaching operating temperature fast enough. Typically a stuck-open thermostat. Repair cost: $150–$400.</li>
       </ul>
 
-      <h2>Why use AutoBrain instead of a standalone scanner?</h2>
-      <p>A standalone OBD2 scanner reads codes. AutoBrain does more:</p>
+      <h2>Why use AutoBrain alongside a scanner?</h2>
+      <p>A standalone OBD2 scanner reads codes. AutoBrain explains them and ties them to your car's history:</p>
       <ul>
         <li><strong>Plain-English explanations</strong> — no need to Google every code number.</li>
         <li><strong>Australian repair cost estimates</strong> — not generic US pricing.</li>
-        <li><strong>Automatic service log entries</strong> — when you scan a code, AutoBrain can log the event with date, mileage, and what was found, building a complete diagnostic history.</li>
-        <li><strong>AI fault prediction</strong> — on paid plans, AutoBrain's AI analyses your OBD2 data over time and warns you about developing issues before they trigger a warning light.</li>
-        <li><strong>Trip logging with GPS</strong> — the OBD2 adapter feeds live data to AutoBrain's trip logger for automatic fuel and route tracking.</li>
+        <li><strong>Diagnostic history</strong> — codes you enter are saved with date and mileage, building a complete history.</li>
+        <li><strong>Predictive maintenance</strong> — on paid plans, AutoBrain uses diagnostic history, service records, fuel efficiency, codes and parts inventory to flag developing issues.</li>
+        <li><strong>ATO logbook</strong> — GPS or manual trips for tax, independent of the OBD2 adapter.</li>
       </ul>
+      <p><strong>Adapter note:</strong> AutoBrain does not support generic ELM327 adapters. A custom AutoBrain OBD2 adapter (live fault-code capture, auto-sleep, GPS trip logging) is in development.</p>
 
-      <h2>Which ELM327 adapter should I buy?</h2>
-      <p>Any ELM327 v2.1+ adapter works with AutoBrain. Popular options in Australia:</p>
+      <h2>Which adapter should I buy?</h2>
+      <p>AutoBrain does not connect to generic ELM327 adapters today. If you want a generic scanner app, popular adapters that work with Torque Pro and Car Scanner include:</p>
       <ul>
         <li><strong>Veepeak OBDCheck BLE+</strong> — reliable Bluetooth, works with iOS and Android (~$35 AUD).</li>
         <li><strong>OBDLink MX+</strong> — premium option with faster readings and better compatibility (~$70 AUD).</li>
-        <li><strong>Generic ELM327 Bluetooth</strong> — $15–$20 on eBay, works fine for basic code reading.</li>
+        <li><strong>Generic ELM327 Bluetooth</strong> — $15–$20 on eBay, fine for basic code reading.</li>
       </ul>
-      <p>Avoid the cheapest no-name adapters — they often use counterfeit chips that drop connections mid-scan. If your adapter keeps disconnecting, try a different one before blaming the app.</p>
+      <p>Avoid the cheapest no-name adapters — they often use counterfeit chips that drop connections mid-scan. For AutoBrain today, enter the code manually; the custom AutoBrain adapter is in development.</p>
 
       <h2>When to see a mechanic instead of just clearing codes</h2>
       <p>An OBD2 code reader is a diagnostic tool, not a repair tool. Clearing a code turns off the check engine light, but if the underlying fault hasn't been fixed, the light will come back. See a mechanic when:</p>
@@ -236,7 +237,7 @@
         </details>
         <details>
           <summary>Do I need a special adapter to read OBD2 codes?</summary>
-          <p>Yes — you need an ELM327-compatible Bluetooth or USB adapter that plugs into your car's OBD2 port. These cost $15–$40 AUD online. Once paired with your phone, an OBD2 app like AutoBrain can read and explain every code in plain English.</p>
+          <p>To scan codes directly from most cars with a generic scanner app, yes — an ELM327-compatible Bluetooth or USB adapter plugs into your car's OBD2 port ($15–$40 AUD). Note: AutoBrain does not support generic ELM327 adapters. You can paste the code manually into AutoBrain for a plain-English explanation and Australian repair cost estimate; a custom AutoBrain OBD2 adapter is in development.</p>
         </details>
         <details>
           <summary>Can I clear the check engine light with an OBD2 app?</summary>
@@ -248,11 +249,11 @@
         </details>
         <details>
           <summary>Is AutoBrain's OBD2 reader free?</summary>
-          <p>AutoBrain offers a free tier that includes basic OBD2 code reading and plain-English explanations. Paid plans add AI-powered diagnostics, predictive fault analysis, and automatic service log entries when you scan codes.</p>
+          <p>AutoBrain's free hosted tier covers fuel, service, logbook and parts tracking for one vehicle. AI diagnostics, predictive maintenance and Vehicle Health Score are on paid plans; self-hosted AutoBrain is free with the full feature set. A custom AutoBrain OBD2 adapter is in development.</p>
         </details>
       </div>
 
-      <p class="u-mt-28">Ready to scan your car? <a href="https://demo.autobrainservice.app">Try the live demo</a> or <a href="../hosted.html">see hosted plans</a> — free tier includes OBD2 code reading.</p>
+      <p class="u-mt-28">Have a code? <a href="https://demo.autobrainservice.app">Try the live demo</a> or <a href="../hosted.html">see hosted plans</a> — the free tier covers fuel, service, logbook and parts tracking.</p>
     
       <h2>Related guides</h2>
       <ul>

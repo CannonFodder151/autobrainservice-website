@@ -111,7 +111,7 @@
         {
           "@type": "Question",
           "name": "Does PHEV tracking work with OBD2?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. AutoBrain reads PHEV-relevant OBD2 PIDs where available: battery state of charge, EV mode distance, engine runtime vs motor runtime, high-voltage battery temperature, and charge/discharge power. The recommended AutoBrain OBD2 adapter provides the most complete live data. Without an adapter, you can still log fill-ups and charges manually." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Planned. The custom AutoBrain OBD2 adapter (in development; generic ELM327 adapters are not supported) will read PHEV-relevant OBD2 PIDs where available: battery state of charge, EV mode distance, engine runtime vs motor runtime, high-voltage battery temperature, and charge/discharge power. Without an adapter, you can still log fill-ups and charges manually." }
         },
         {
           "@type": "Question",
@@ -250,7 +250,7 @@
       <p>Without the blended view, Sarah sees "$14.60/100km on petrol" and "$3.60/100km electric" as separate numbers. The blended $6.90/100km is what actually hits her wallet — and it's the number she uses to decide if the PHEV makes financial sense vs a pure EV or ICE.</p>
 
       <h2>OBD2 integration: automatic EV% split</h2>
-      <p>With the recommended AutoBrain OBD2 adapter (or any ELM327 v1.4+), AutoBrain reads PHEV-specific PIDs where the vehicle supports them:</p>
+      <p>With the planned custom AutoBrain OBD2 adapter (in development; generic ELM327 adapters are not supported), AutoBrain will read PHEV-specific PIDs where the vehicle supports them:</p>
       <ul>
         <li><strong>Battery state of charge (SoC)</strong> — live high-voltage pack percentage</li>
         <li><strong>EV mode distance</strong> — kilometres driven on electric only (from vehicle ECU)</li>
@@ -258,7 +258,7 @@
         <li><strong>High-voltage battery temperature</strong> — thermal management insight</li>
         <li><strong>Charge/discharge power</strong> — real-time kW flow in/out of the pack</li>
       </ul>
-      <p>These PIDs auto-populate the EV distance and engine distance fields, making the EV% split accurate without manual entry. Without an adapter, you can still log fill-ups and charges manually and enter the EV distance per trip.</p>
+      <p>When the adapter ships, these PIDs will auto-populate the EV distance and engine distance fields, making the EV% split accurate without manual entry. Without an adapter, you can still log fill-ups and charges manually and enter the EV distance per trip.</p>
 
       <h2>Existing fuel data is preserved</h2>
       <p>Switching a vehicle's powertrain to PHEV is non-destructive:</p>
@@ -308,7 +308,7 @@
         </details>
         <details>
           <summary>Does PHEV tracking work with OBD2?</summary>
-          <p>Yes. AutoBrain reads PHEV-relevant OBD2 PIDs where available: battery state of charge, EV mode distance, engine runtime vs motor runtime, high-voltage battery temperature, and charge/discharge power. The recommended AutoBrain OBD2 adapter provides the most complete live data. Without an adapter, you can still log fill-ups and charges manually.</p>
+          <p>Planned. The custom AutoBrain OBD2 adapter (in development; generic ELM327 adapters are not supported) will read PHEV-relevant OBD2 PIDs where available: battery state of charge, EV mode distance, engine runtime vs motor runtime, high-voltage battery temperature, and charge/discharge power. Without an adapter, you can still log fill-ups and charges manually.</p>
         </details>
         <details>
           <summary>Are my existing fuel logs preserved when I switch a vehicle to PHEV?</summary>

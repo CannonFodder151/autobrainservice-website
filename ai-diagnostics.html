@@ -79,7 +79,7 @@
         {
           "@type": "Question",
           "name": "Do I need an OBD2 adapter to use AI Diagnostics?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. You can describe symptoms in plain English without any hardware. Adding a $15–$40 ELM327 Bluetooth adapter lets AutoBrain read live OBD2 codes and sensor data directly, which improves accuracy and enables predictive maintenance alerts based on sensor trends." }
+          "acceptedAnswer": { "@type": "Answer", "text": "No. You can describe symptoms in plain English or paste an OBD2 code without any hardware. AutoBrain does not support generic ELM327 adapters; a custom AutoBrain OBD2 adapter with live fault-code capture is in development. Manual code entry gives you plain-English meaning, severity, affected parts and Australian cost estimates today." }
         },
         {
           "@type": "Question",
@@ -99,7 +99,7 @@
         {
           "@type": "Question",
           "name": "Can AutoBrain predict failures before a warning light appears?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes — that's predictive maintenance, which works alongside AI Diagnostics. With an OBD2 adapter connected, AutoBrain continuously monitors sensor trends (coolant temp creeping up, O2 voltage drifting, fuel trim leaning out, battery voltage declining) and alerts you when a component shows early warning signs. The Vehicle Health Score summarises this into a single 0–100 rating. See the Vehicle Health Score page for details." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes — that's predictive maintenance, which works alongside AI Diagnostics. AutoBrain uses your diagnostic history, service records, fuel efficiency, manually entered OBD-II codes and parts inventory to flag developing issues. The Vehicle Health Score summarises this into a single 0–100 rating. See the Vehicle Health Score page for details." }
         },
         {
           "@type": "Question",
@@ -184,7 +184,7 @@
         <div class="card">
           <span class="icon">📟</span>
           <h3>Paste the OBD2 code</h3>
-          <p>Scan with any ELM327 adapter or enter manually: P0300, P0420, P0171, B1001, C1234. Get plain-English meaning, severity, affected parts, and Australian cost range.</p>
+          <p>Enter a code manually: P0300, P0420, P0171, B1001, C1234. Get plain-English meaning, severity, affected parts, and Australian cost range. AutoBrain does not support generic ELM327 adapters; a custom AutoBrain OBD2 adapter is in development.</p>
         </div>
       </div>
     </div>
@@ -250,12 +250,12 @@
 
     <div class="card u-mt-28">
       <h2>Integration with predictive maintenance</h2>
-      <p>AI Diagnostics doesn't exist in isolation. With an OBD2 adapter connected:</p>
+      <p>AI Diagnostics doesn't exist in isolation. It feeds the rest of your AutoBrain records:</p>
       <ul>
         <li><strong>Vehicle Health Score</strong> incorporates diagnostic history into the 0–100 rating</li>
-        <li><strong>Trend alerts</strong> fire when sensor data suggests a component is degrading (before a code sets)</li>
-        <li><strong>Service predictions</strong> use fault code history + sensor trends + service intervals</li>
+        <li><strong>Service predictions</strong> use fault code history + service records + service intervals</li>
         <li><strong>Resale estimates</strong> factor in documented diagnostic history</li>
+        <li><strong>Health score inputs</strong> also include fuel efficiency, manual OBD-II codes and parts inventory</li>
       </ul>
       <p class="u-mt-14"><a href="vehicle-health-score.html">See Vehicle Health Score →</a> | <a href="blog/predictive-maintenance-car-ai-diagnostics.html">Read predictive maintenance guide →</a></p>
     </div>
@@ -295,7 +295,7 @@
         </details>
         <details>
           <summary>Do I need an OBD2 adapter to use AI Diagnostics?</summary>
-          <p>No. You can describe symptoms in plain English without any hardware. Adding a $15–$40 ELM327 Bluetooth adapter lets AutoBrain read live OBD2 codes and sensor data directly, which improves accuracy and enables predictive maintenance alerts based on sensor trends.</p>
+          <p>No. You can describe symptoms in plain English or paste an OBD2 code without any hardware. AutoBrain does not support generic ELM327 adapters; a custom AutoBrain OBD2 adapter with live fault-code capture is in development. Manual code entry gives you plain-English meaning, severity, affected parts and Australian cost estimates today.</p>
         </details>
         <details>
           <summary>What OBD2 codes does AutoBrain support?</summary>
@@ -311,7 +311,7 @@
         </details>
         <details>
           <summary>Can AutoBrain predict failures before a warning light appears?</summary>
-          <p>Yes — that's predictive maintenance, which works alongside AI Diagnostics. With an OBD2 adapter connected, AutoBrain continuously monitors sensor trends (coolant temp creeping up, O2 voltage drifting, fuel trim leaning out, battery voltage declining) and alerts you when a component shows early warning signs. The Vehicle Health Score summarises this into a single 0–100 rating. See the Vehicle Health Score page for details.</p>
+          <p>Yes — that's predictive maintenance, which works alongside AI Diagnostics. AutoBrain uses your diagnostic history, service records, fuel efficiency, manually entered OBD-II codes and parts inventory to flag developing issues. The Vehicle Health Score summarises this into a single 0–100 rating. See the Vehicle Health Score page for details.</p>
         </details>
         <details>
           <summary>Is my diagnostic data private?</summary>
