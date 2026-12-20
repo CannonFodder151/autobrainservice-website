@@ -11,6 +11,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [0.3.329] - 2026-12-20
+
+### Fixed (AUT-1466)
+- fix(backend): bump redis-py 5.2.1 -> 6.4.0 to satisfy Celery/kombu Redis transport requirement (>=6.1.0) and eliminate VersionMismatch crash on Default
+
+## [0.3.328] - 2026-12-20
+
 ### Fixed (AUT-1451)
 - fix(ci): resolve merge conflict markers in `backend/tests/test_car_check_ai.py` and `backend/app/services/passkey.py` introduced by PR #1441 merge, which caused backend CI tests to fail with SyntaxError
 
