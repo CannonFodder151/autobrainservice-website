@@ -64,7 +64,7 @@
         {
           "@type": "Question",
           "name": "Do I need an OBD2 adapter?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No. Service history, fuel tracking, rego lookup and the resale estimate work without any hardware. Add a $15–$40 ELM327 adapter for live OBD2 diagnostics and AI predictions." }
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Service history, fuel tracking, rego lookup and the resale estimate work without any hardware. Live OBD2 data is planned for the AutoBrain OBD2 adapter (in development); generic ELM327 adapters are not supported." }
         },
         {
           "@type": "Question",
@@ -124,6 +124,7 @@
           <li><a href="car-diagnostics.html">Diagnostics Guide</a></li>
           <li><a href="ha-coming-soon.html">HA Integration</a></li>
           <li><a href="rego-status.html">Rego Status</a></li>
+          <li><a href="maintenance-tracking.html">Maintenance Tracking</a></li>
           <li><a href="coming-soon.html">Coming Soon</a></li>
           <li><a href="changelog.html">Changelog</a></li>
           <li><a href="blog.html">Blog</a></li>
@@ -152,7 +153,7 @@
         <span class="icon">⛽</span><h3>Fuel &amp; Service Record Tracking</h3><p>Log every fill-up and service to see how much your car really costs to run. Track fuel economy in L/100km, monitor spending trends, and claim back a percentage of your fuel and service costs on tax with easy exports. Servo Spy (below) watches fuel prices for you.</p></div>
       <div class="card">
         <div class="live u-badge-static">Now live</div>
-        <span class="icon">📟</span><h3>OBD-II Diagnostics</h3><p>Describe symptoms or paste OBD2 codes and AutoBrain returns likely causes, severity, affected parts and an Australian cost estimate. Works with a rule-based fallback so diagnostics stay available even when the AI model is unreachable. Add a $15–$40 ELM327 adapter for live OBD2 data — the adapter is optional, not required.</p></div>
+        <span class="icon">📟</span><h3>OBD-II Diagnostics</h3><p>Describe symptoms or paste OBD2 codes and AutoBrain returns likely causes, severity, affected parts and an Australian cost estimate. Works with a rule-based fallback so diagnostics stay available even when the AI model is unreachable. Live OBD2 data is planned for the AutoBrain OBD2 adapter (in development) — no adapter is required for diagnostics.</p></div>
       <div class="card">
         <div class="live u-badge-static">Now live</div>
         <span class="icon">🔧</span><h3>DIY + Shop Servicing Records</h3><p>Whether you're a hands-on enthusiast who wrenches on weekends or you prefer a trusted mechanic, keep a complete service history with dates, mileage and costs. Perfect for staying organised and knowing exactly what's been done. <a href="maintenance-tracking.html">Learn more →</a></p></div>
@@ -162,7 +163,7 @@
       <div class="card">
         <div class="tier-tag">Paid · Enthusiast / Garage</div>
         <span class="icon">🛡️</span><h3>Rego Status</h3>
-        <p>Daily rego expiry tracking for every vehicle, a colour-coded status badge on each vehicle card, and expiry notifications 30 / 7 / 1 days out (plus the moment the state flips your rego to expired or unregistered). Backs onto the same Australian Rego Lookup tool that returns VIN, body, colour and current status. <a href="rego-status.html">Learn more →</a></p>
+        <p>Daily rego expiry tracking for every vehicle, a colour-coded status badge on each vehicle card, and a configurable expiry reminder (set your lead time in notification settings). Backs onto the same Australian Rego Lookup tool that returns VIN, body, colour and current status. <a href="rego-status.html">Learn more →</a></p>
       </div>
       <div class="card">
         <div class="live u-badge-static">Now live</div>
@@ -215,11 +216,15 @@
       <a href="vehicle-health-score.html" class="card u-center-inherit">
         <div class="live u-badge-static">Now live</div>
         <span class="icon">📊</span><h3>Vehicle Health Score</h3>
-        <p>Your car's health in one 0–100 number. OBD2 live data, service history, driving patterns and AI trends — with deterministic fallback.</p>
+        <p>Your car's health in one 0–100 number, scored from diagnostics, service records, fuel efficiency, OBD-II codes and parts inventory — with deterministic fallback.</p>
       </a>
       <a href="rego-status.html" class="card u-center-inherit">
         <span class="icon">🛡️</span><h3>Rego Status</h3>
         <p>Daily rego expiry tracking and expiry notifications for every vehicle on the paid plans.</p>
+      </a>
+      <a href="maintenance-tracking.html" class="card u-center-inherit">
+        <span class="icon">🔧</span><h3>Maintenance Tracking</h3>
+        <p>Car maintenance schedule, complete vehicle service history, reminders by time and kilometres, fuel costs and parts.</p>
       </a>
       <a href="ownership-advisor.html" class="card u-center-inherit">
         <span class="icon">🚗</span><h3>Ownership Advisor</h3>

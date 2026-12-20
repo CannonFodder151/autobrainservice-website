@@ -60,7 +60,7 @@
         {
           "@type": "Question",
           "name": "What notifications will I get?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Expiry heads-up at 30 days, 7 days and 1 day out, plus a separate alert the moment the state flips your rego to expired or unregistered. Mute any of them under Settings → Notifications." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Set your reminder lead time in Settings → Notifications (rego expiry days, default off). When the vehicle enters that window, AutoBrain sends one expiry reminder on your enabled channels. The vehicle-card badge turns red once the registration lapses." }
         },
         {
           "@type": "Question",
@@ -109,6 +109,7 @@
           <li><a href="car-diagnostics.html">Diagnostics Guide</a></li>
           <li><a href="ha-coming-soon.html">HA Integration</a></li>
           <li><a href="rego-status.html">Rego Status</a></li>
+          <li><a href="maintenance-tracking.html">Maintenance Tracking</a></li>
           <li><a href="changelog.html">Changelog</a></li>
           <li><a href="blog.html">Blog</a></li>
           <li><a href="privacy.html">Privacy</a></li>
@@ -134,8 +135,8 @@
 
     <div class="grid">
       <div class="card"><span class="icon">📅</span><h3>Daily expiry tracking</h3><p>A background job runs every night around midnight (your account timezone) and refreshes each vehicle's rego expiry from the state source. Open AutoBrain in the morning and the date on your vehicle card is already current — no manual refresh.</p></div>
-      <div class="card"><span class="icon">🟢</span><h3>Status badge on every vehicle card</h3><p>Every vehicle card carries a colour-coded rego status badge: green when current, amber inside the warning window, red the day it lapses. Tap the badge to drill into the state record and full vehicle details.</p></div>
-      <div class="card"><span class="icon">🔔</span><h3>Expiry notifications</h3><p>AutoBrain pings 30 days, 7 days and 1 day before rego expires, plus a separate alert the moment the state reports the registration as expired or unregistered. Mute any of them in Settings.</p></div>
+      <div class="card"><span class="icon">🟢</span><h3>Status badge on every vehicle card</h3><p>Every vehicle card carries a rego status badge: green when the registration is valid, red once it lapses. Tap the badge to drill into the state record and full vehicle details.</p></div>
+      <div class="card"><span class="icon">🔔</span><h3>Expiry notifications</h3><p>Choose your reminder lead time in Settings → Notifications (default off). When a vehicle enters that window, AutoBrain sends one expiry reminder on your enabled channels.</p></div>
       <div class="card"><span class="icon">🔎</span><h3>Rego Lookup tool — VIN + rego</h3><p>Already have a plate? Run the Rego Lookup tool directly from AutoBrain to pull make, model, VIN, body, colour, fuel type and current registration status — same backing service that runs the free <a href="https://autobrainservice.app/blog/free-rego-lookup-australia.html">rego lookup</a> on the website.</p></div>
       <div class="card"><span class="icon">🇦🇺</span><h3>Every Australian state &amp; territory</h3><p>NSW, VIC, QLD, WA, SA, TAS, ACT and NT — the lookup and daily refresh run through the state-by-state AutoBrain Rego Lookup service.</p></div>
       <div class="card"><span class="icon">🔒</span><h3>Private by design</h3><p>Lookups are scoped to your account, snapshots are written to your own vehicle record, and nothing is shared with other owners or used to train models. Self-hosted AutoBrain uses the same code path against your own rego-lookup-api.</p></div>
@@ -156,7 +157,7 @@
       <div class="card popular">
         <div class="tier-tag">Enthusiast</div>
         <h3>Rego Status · 1 vehicle</h3>
-        <p>Daily expiry refresh, vehicle-card status badge, 30 / 7 / 1-day expiry notifications and expiry-state alerts. Rego Lookup included.</p>
+        <p>Daily expiry refresh, vehicle-card status badge, configurable expiry reminder and Rego Lookup included.</p>
       </div>
       <div class="card popular">
         <div class="tier-tag">Garage</div>
@@ -182,7 +183,7 @@
       </details>
       <details>
         <summary>What notifications will I get?</summary>
-        <p>Expiry heads-up at <strong>30 days, 7 days and 1 day</strong> out, plus a separate alert the moment the state flips your rego to <strong>expired or unregistered</strong>. Mute any of them under Settings → Notifications.</p>
+        <p>Set your reminder lead time in Settings → Notifications (<strong>rego expiry days</strong>, default off). When the vehicle enters that window, AutoBrain sends one expiry reminder on your enabled channels. The vehicle-card badge turns red once the registration lapses.</p>
       </details>
       <details>
         <summary>Which states are covered?</summary>
@@ -203,7 +204,7 @@
 <section class="u-py-56" id="start">
   <div class="container">
     <h2>Get <span class="b">Rego Status</span> today</h2>
-    <p class="lead">Try any paid plan free for 7 days. Cancel before the trial ends and you won't be charged.</p>
+    <p class="lead">Try Enthusiast or Garage free for 7 days on monthly billing. Cancel before the trial ends and you won't be charged; annual plans are paid upfront with two months free.</p>
     <div class="u-center">
       <a class="cta" href="https://hosted.autobrainservice.app/" data-gtm-event="signup_start">Start 7-day free trial</a>
     </div>
@@ -211,26 +212,6 @@
   </div>
 </section>
 
-<section id="testimonials" class="u-py-56">
-  <div class="container">
-    <h2>What owners <span class="b">say about Rego Status</span></h2>
-    <p class="lead">How daily rego tracking saves Australian drivers from surprise expiries.</p>
-    <div class="testimonials">
-      <div class="testimonial">
-        <blockquote>Got the 7-day warning, renewed on my lunch break. Before AutoBrain I'd forget until I saw the fine in the mail.</blockquote>
-        <cite>— Matt, Mazda CX-5 owner (Perth)</cite>
-      </div>
-      <div class="testimonial">
-        <blockquote>The badge on the vehicle card is brilliant — green means good, amber means act now. My partner's car went red last month and we renewed that night.</blockquote>
-        <cite>— Sarah, dual-vehicle household (Sydney)</cite>
-      </div>
-      <div class="testimonial">
-        <blockquote>We run AutoBrain for our club fleet. Rego Status means the secretary doesn't have to chase 20 owners every quarter.</blockquote>
-        <cite>— Car club treasurer (Adelaide)</cite>
-      </div>
-    </div>
-  </div>
-</section>
 
 <footer>
   <div class="container">
