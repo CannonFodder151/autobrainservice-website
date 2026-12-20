@@ -51,7 +51,7 @@ jobs:
           output_location: ""      # static site content is the repo root
 
   build_and_deploy_job:
-    if: github.event_name != 'pull_request'
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: [self-hosted, linux, x64, vm2]
     name: Build and Deploy Job
     # App-wide staging quota: serialize uploads (AUT-1350). Job-level so the
