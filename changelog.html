@@ -92,6 +92,191 @@
 
     <!-- CHANGELOG-START -->
     <div class="release">
+      <h2>v0.3.340</h2>
+      <div class="date">2026-12-21</div>
+      <h3>Fixed (AUT-1703)</h3>
+      <ul>
+        <li>fix(sync): wire service_plan.dart into shared frontend models.dart so the mobile sync part-directive guard passes (autobrain#1674)</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.339</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-856)</h3>
+      <ul>
+        <li>fix(ci): add pytest-cov to AI requirements for health score coverage gate</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.338</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Added (AUT-1652)</h3>
+      <ul>
+        <li>feat(mobile): honest coverage badge with generic/enhanced/limited states, plain-language tier explanations, explicit limited reason codes + safe next steps, and store-safe copy driven by server-provided <code>coverageVersion</code></li>
+      </ul>
+      <h3>Added (AUT-1654)</h3>
+      <ul>
+        <li>feat(service-plan): explainable per-vehicle service-plan API with structured basis/rationale, heuristic confidence, diagnostic safety handling, server-side telemetry, and default-off <code>SERVICE_PLAN_ENABLED</code> rollout flag (AUT-400 Phase 0)</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.337</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Added (AUT-1649)</h3>
+      <ul>
+        <li>feat(coverage): publish versioned coverage registry v1 (<code>GET /api/v1/coverage/matrix</code>, generic-only with explicit <code>enhanced: none</code>) and <code>enhanced_coverage_enabled</code> feature flag default OFF for AUT-401 Phase 0</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.336</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1552)</h3>
+      <ul>
+        <li>fix(hosted): switch MinIO pin to arm64-capable <code>pgsty/minio</code> mirror — <code>elestio/minio</code>'s arm64 manifest ships amd64 binaries (<code>Exec format error</code> on the aarch64 Oracle VM), which left MinIO unhealthy and backend/frontend/dongle stuck in <code>created</code></li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.335</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1552)</h3>
+      <ul>
+        <li>fix(hosted): map hosted compose <code>postgres-data</code>/<code>hub-data</code> volumes to the live EP5 external volumes (<code>autobrain-postgres-data</code>, <code>hub_data</code>) so a stack sync/redeploy preserves existing data instead of creating empty project-prefixed volumes</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.334</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Security (AUT-1509)</h3>
+      <ul>
+        <li>fix(security): bump <code>pgvector/pgvector:pg17</code> to <code>1.0.0-pg17@sha256:5b07d56d...</code> (Debian 13.8), <code>nginx/nginx-unprivileged:stable-alpine</code> to <code>1.30.9@sha256:4d4a6da0...</code>, and python base images to <code>python:3.13.18-slim-trixie@sha256:608ead88...</code> to clear trivy base-image scan CVEs; suppress residual unfixed-by-image CVEs in <code>.trivyignore</code> with reachability justifications</li>
+      </ul>
+      <h3>Added (AUT-1568)</h3>
+      <ul>
+        <li>feat(obd): persist live OBD-II PID sessions with REST ingest + WebSocket streaming, CSV/KML export, freeze frame/readiness/Mode 6 snapshots, generic DTC description enrichment, and enriched DTC details in AI diagnostics</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.333</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1465)</h3>
+      <ul>
+        <li>chore(deploy): bump demo/default compose digest pins to the clean 0.3.331 images (backend 0bece3ed, ai 1c17d8e8, demo frontend 1236e1c5, default frontend d9784f38) — removes the broken 0.3.327 digest pin that caused the default.autobrainservice.app crash loop</li>
+      </ul>
+      <h3>Fixed (AUT-1467)</h3>
+      <ul>
+        <li>ci: add merge-conflict-marker, compileall, app.main import and passkey regression gates</li><li>ci: post-build backend container smoke test (/health, /api/v1/auth/config, login 401, no Celery VersionMismatch)</li><li>ci: external synthetic monitor for default/demo/hosted health with Discord alerts</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.332</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-328)</h3>
+      <ul>
+        <li>fix(frontend): wrap backend-unreachable screen in MaterialApp so a failed boot probe renders the retry UI instead of crashing with a null-check error</li><li>test(frontend): capture real App Store screenshots (login + signup) for 6.9/6.7/6.5/5.5 iPhone and 12.9 iPad sizes, with dimension/content verification script</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.331</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1087)</h3>
+      <ul>
+        <li>fix(ci): pin MinIO to <code>elestio/minio@sha256:25348a25...</code> (official image layout; elestio rebuild of MinIO RELEASE.2025-09-07T16-13-09Z built 2025-10-15) — upstream <code>minio/minio</code> Docker Hub images are gone and <code>quay.io/minio/minio</code> requires auth, breaking the Security pin guard and Portainer deploys</li><li>fix(ci): detect auto-bump by HEAD change in <code>build-shop.yml</code> (AUT-296) so Shop image builds skip cleanly when there are no unreleased changes instead of failing PR creation</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.330</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1088)</h3>
+      <ul>
+        <li>fix(ci): respect CI <code>DATABASE_URL</code> in <code>backend/tests/conftest.py</code> (normalize to asyncpg, fall back to localhost:5432 instead of hardcoding 172.22.0.1:5433), fixing backend test connection failures</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.329</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1466)</h3>
+      <ul>
+        <li>fix(backend): bump redis-py 5.2.1 -&gt; 6.4.0 to satisfy Celery/kombu Redis transport requirement (&gt;=6.1.0) and eliminate VersionMismatch crash on Default</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.328</h2>
+      <div class="date">2026-12-20</div>
+      <h3>Fixed (AUT-1451)</h3>
+      <ul>
+        <li>fix(ci): resolve merge conflict markers in <code>backend/tests/test_car_check_ai.py</code> and <code>backend/app/services/passkey.py</code> introduced by PR #1441 merge, which caused backend CI tests to fail with SyntaxError</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.327</h2>
+      <div class="date">2026-11-28</div>
+      <h3>Fixed (AUT-1091)</h3>
+      <ul>
+        <li>fix(ci): prevent <code>auto-bump.sh</code> from modifying <code>CHANGELOG.md</code> when no unreleased changes exist</li>
+      </ul>
+      <h3>Added (AUT-743)</h3>
+      <ul>
+        <li>docs(secrets): add Kubernetes section and rotation procedures to secret-file-pattern.md</li>
+      </ul>
+      <h3>Fixed (AUT-1151)</h3>
+      <ul>
+        <li>fix(env): update <code>.env.example</code> stale backup DNS references to backup service</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.326</h2>
+      <div class="date">2026-11-28</div>
+      <h3>Added (AUT-1031)</h3>
+      <ul>
+        <li>feat(deps): Configure Dependabot for automated dependency updates across all ecosystems (Docker, Python, npm, pub, GitHub Actions)</li><li>feat(deps): Add auto-merge workflow for Dependabot patch/minor PRs with passing CI</li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.325</h2>
+      <div class="date">2026-11-27</div>
+      <h3>Security (AUT-895)</h3>
+      <ul>
+        <li>Pin floating base image tags to immutable digests to fix trivy scan findings (GH #1050):</li><li><code>docker/runner/Dockerfile</code>: pin <code>ghcr.io/actions/actions-runner:latest</code> to <code>sha256:6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300</code></li><li><code>docker/frontend/Dockerfile</code>: pin <code>ghcr.io/cirruslabs/flutter:3.38.2</code> to <code>sha256:f207a06162d1335cf44e4cc8ed997d605ab41dbd88fdc70e528fb32f2c663ef0</code></li>
+      </ul>
+    </div>
+
+    <div class="release">
+      <h2>v0.3.324</h2>
+      <div class="date">2026-11-26</div>
+      <h3>Added (AUT-6415)</h3>
+      <ul>
+        <li>feat(docker): merge dongle-server + backup GUI into backend container (AUT-6415)</li>
+      </ul>
+      <h3>Fixed (AUT-4821)</h3>
+      <ul>
+        <li>fix(backup): <code>run_backup_offsite</code> now raises <code>RuntimeError</code> when <code>_push_offsite</code> returns <code>False</code>, so Celery reports FAIL instead of SUCCESS on a silent no-op; regression test added in <code>test_backup_offsite.py::test_push_failure_raises</code> (AUT-4821)</li>
+      </ul>
+      <h3>Added (AUT-3857)</h3>
+      <ul>
+        <li>feat(health-score): Vehicle Health Score deterministic-first module with rule-based fallback + 9Router enrichment; <code>GET /vehicles/{id}/health-score</code> endpoint (AUT-3857)</li>
+      </ul>
+      <h3>Added (AUT-322)</h3>
+      <ul>
+        <li>chore(mobile): mobile release v0.3.311+253 — <code>release-mobile.yml</code> <code>promote_to_production</code> flag now promotes the closed-testing release to Google Play production (staged rollout 10% → 50% → 100%); shared changelog entry for mobile GitHub Release (AUT-322)</li>
+      </ul>
+    </div>
+
+    <div class="release">
       <h2>v0.3.323</h2>
       <div class="date">2026-11-22</div>
       <h3>Added (AUT-670)</h3>
