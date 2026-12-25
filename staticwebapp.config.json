@@ -67,6 +67,21 @@
       "headers": {
         "Cache-Control": "public, max-age=3600"
       }
+    },
+    {
+      "route": "/blog/best-car-maintenance-app-australia-2026.html",
+      "redirect": "/blog/best-car-maintenance-tracker-apps.html",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/top-5-car-maintenance-trackers.html",
+      "redirect": "/blog/best-car-maintenance-tracker-apps.html",
+      "statusCode": 301
+    },
+    {
+      "route": "/blog/ownership-advisor-coming-soon.html",
+      "redirect": "/blog/ownership-advisor-live.html",
+      "statusCode": 301
     }
   ]
 }
