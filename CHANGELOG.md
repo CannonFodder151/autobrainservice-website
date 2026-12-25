@@ -11,6 +11,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [0.3.355] - 2026-12-25
+
+### Added (AUT-1677)
+- feat(aut-1677): wire INSIGHTS_PACK_ENABLED env flag across compose tiers + gating tests (PR #2008)
+
+## [0.3.354] - 2026-12-25
+
+### Changed (AUT-2052)
+- fix(docker-compose): expose INSIGHTS_PACK_ENABLED env var across all backend tiers (default/demo/hosted/prod) (AUT-2052)
+
 ## [0.3.353] - 2026-12-25
 
 ### Fixed (AUT-1034)
