@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+    <!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBD Diagnostics — AutoBrain | Live OBD2 Sessions</title>
+<meta name="description" content="AutoBrain OBD diagnostics: live OBD2 PID sessions, freeze frame, readiness, Mode 6 snapshots, DTC enrichment and CSV/KML export.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://autobrainservice.app/obd-diagnostics.html">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AutoBrain">
+    <meta property="og:title" content="OBD Diagnostics — AutoBrain | Live OBD2 Sessions &amp; DTC Details Australia">
+<meta property="og:description" content="Live OBD2 PID sessions, freeze frame, readiness, Mode 6 snapshots, DTC enrichment and CSV/KML export. AutoBrain OBD diagnostics.">
+<meta property="og:url" content="https://autobrainservice.app/obd-diagnostics.html">
+<meta property="og:image" content="https://autobrainservice.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="400">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OBD Diagnostics — AutoBrain | Live OBD2 Sessions & DTC Details">
+<meta name="twitter:description" content="Live OBD2 PID sessions, freeze frame, readiness, Mode 6 snapshots, DTC enrichment and CSV/KML export.">
+<meta name="twitter:image" content="https://autobrainservice.app/assets/og-image.png">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://autobrainservice.app/obd-diagnostics.html#webpage",
+      "url": "https://autobrainservice.app/obd-diagnostics.html",
+      "name": "OBD Diagnostics — AutoBrain",
+      "isPartOf": { "@type": "WebSite", "name": "AutoBrain", "url": "https://autobrainservice.app/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://autobrainservice.app/" },
+        { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://autobrainservice.app/features.html" },
+        { "@type": "ListItem", "position": 3, "name": "OBD Diagnostics", "item": "https://autobrainservice.app/obd-diagnostics.html" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is AutoBrain OBD diagnostics?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Live OBD2 PID sessions with REST ingest and WebSocket streaming, freeze frame, readiness and Mode 6 snapshots, generic DTC description enrichment, and enriched DTC details in AI diagnostics, with CSV/KML export." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use any OBD2 adapter?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. AutoBrain does not support generic ELM327 adapters; only the custom-built AutoBrain OBD2 adapter is supported. Manual OBD2 code entry works without any hardware." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I export OBD sessions?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. OBD2 PID sessions export to CSV and KML for analysis outside the app." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" hreflang="en-AU" href="https://autobrainservice.app/obd-diagnostics.html">
+<link rel="alternate" hreflang="x-default" href="https://autobrainservice.app/obd-diagnostics.html">
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="brand u-inherit" aria-label="AutoBrain home">
+      <img src="assets/logo.png" alt="AutoBrain logo" width="38" height="38">
+      <span><span class="a">Auto</span><span class="b">Brain</span></span>
+    </a>
+    <ul>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="selfhost.html">Self-Host</a></li>
+      <li><a href="hosted.html">Plans</a></li>
+      <li><a href="car-clubs.html">Car Clubs</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="nav-more">
+        <button class="more-btn" id="moreBtn" aria-haspopup="true" aria-expanded="false">More &#9662;</button>
+        <ul class="more-menu">
+          <li><a href="car-diagnostics.html">Diagnostics Guide</a></li>
+          <li><a href="ha-coming-soon.html">HA Integration</a></li>
+          <li><a href="rego-status.html">Rego Status</a></li>
+          <li><a href="maintenance-tracking.html">Maintenance Tracking</a></li>
+          <li><a href="coming-soon.html">Coming Soon</a></li>
+          <li><a href="changelog.html">Changelog</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="ai-data.html">AI &amp; your data</a></li>
+        </ul>
+      </li>
+      <li><a class="cta nav-cta" href="https://demo.autobrainservice.app">Live Demo</a></li>
+      <li><a class="cta nav-cta" href="https://autobrain.square.site/shop/merch-autobrain/3XXP3MDFGSADEHZYG3GIT6D6" rel="noopener" target="_blank">🛍️ Merch</a></li>
+      <li class="nav-theme"><button class="theme-btn" id="themeBtn" title="Toggle theme" aria-label="Toggle light/dark theme">🌙</button></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<section class="page">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Home</a> <span aria-hidden="true">›</span>
+      <a href="features.html">Features</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">OBD Diagnostics</span>
+    </nav>
+    <h1>OBD Diagnostics — <span class="b">Live OBD2 Sessions &amp; DTC Details</span></h1>
+    <p class="lead">Live OBD2 PID sessions with REST ingest and WebSocket streaming, freeze frame, readiness and Mode 6 snapshots, generic DTC description enrichment, and enriched DTC details inside AutoBrain AI diagnostics — with CSV/KML export.</p>
+
+    <div class="card u-mt-28">
+      <h2>What it is</h2>
+      <p>OBD diagnostics is AutoBrain's direct connection to your vehicle's OBD2 port. It starts and persists live OBD2 PID sessions, streams data over WebSocket, captures freeze frame, readiness and Mode 6 snapshots, enriches generic DTC descriptions, and surfaces enriched DTC details inside AutoBrain's AI diagnostics. Sessions export to CSV and KML.</p>
+      <p class="u-mt-14">Works with the custom AutoBrain OBD2 adapter. Generic ELM327 adapters are not supported — a custom adapter is required for live data.</p>
+    </div>
+
+    <div class="card u-mt-28">
+      <h2>What you get</h2>
+      <ul>
+        <li><strong>Live OBD2 PID sessions</strong> — REST ingest plus WebSocket streaming.</li>
+        <li><strong>Freeze frame, readiness &amp; Mode 6 snapshots</strong> — the same data a mechanic sees.</li>
+        <li><strong>Generic DTC enrichment</strong> — plain-English descriptions of fault codes.</li>
+        <li><strong>Enriched DTC details in AI diagnostics</strong> — codes feed your symptom-to-cause analysis.</li>
+        <li><strong>CSV / KML export</strong> — take session data out of the app.</li>
+      </ul>
+    </div>
+
+    <div class="card u-mt-28">
+      <h2>Hardware</h2>
+      <p>AutoBrain does not support generic ELM327 adapters; only the custom-built AutoBrain OBD2 adapter is supported. The custom adapter is in development — join the waitlist by emailing sales@autobrainservice.app. Without hardware, you can still describe symptoms or paste OBD2 codes into AI diagnostics and get plain-English answers.</p>
+      <p class="u-mt-14"><a href="obd2.html">Custom OBD2 port →</a> · <a href="ai-diagnostics.html">AI Diagnostics →</a></p>
+    </div>
+
+    <div class="card u-mt-28">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>What is AutoBrain OBD diagnostics?</summary>
+          <p>Live OBD2 PID sessions with REST ingest and WebSocket streaming, freeze frame, readiness and Mode 6 snapshots, generic DTC description enrichment, and enriched DTC details in AI diagnostics, with CSV/KML export.</p>
+        </details>
+        <details>
+          <summary>Can I use any OBD2 adapter?</summary>
+          <p>No. AutoBrain does not support generic ELM327 adapters; only the custom-built AutoBrain OBD2 adapter is supported. Manual OBD2 code entry works without any hardware.</p>
+        </details>
+        <details>
+          <summary>Can I export OBD sessions?</summary>
+          <p>Yes. OBD2 PID sessions export to CSV and KML for analysis outside the app.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div>© 2026 <span class="glow">AutoBrain</span> — a product of Perfection IT Services · ABN 25 839 782 423 · MIT-licensed open-source platform</div>
+    <div><a href="privacy.html">Privacy</a> · <a href="ai-data.html">AI &amp; your data</a> · <a href="about.html">About</a> · <a href="changelog.html">Changelog</a> · <a href="blog.html">Blog</a> · <a href="mailto:sales@autobrainservice.app">Contact</a> · <a href="https://github.com/CannonFodder151/autobrain">GitHub</a> · <a href="https://www.facebook.com/people/AutoBrain/61593071546666/" rel="noopener">Facebook</a></div>
+  </div>
+</footer>
+
+<script src="nav.js"></script>
+</body>
+</html>
