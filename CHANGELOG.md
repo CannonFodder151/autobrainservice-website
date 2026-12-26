@@ -11,6 +11,24 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [0.3.367] - 2026-12-26
+
+### Added (AUT-2482)
+- feat(backend): deterministic VASS rule engine service (`backend/app/services/vass.py`) with normalization, PASS/FAIL/CONDITIONAL/NOT_APPLICABLE evaluation, `vass_rules` DB table + seed data, and `POST /vass/check` endpoint (PR #2370, AUT-2482)
+
+## [0.3.366] - 2026-12-26
+
+### Added (AUT-2405, AUT-2407, AUT-2408)
+- feat(shop-website): workshop management page (/workshops) with create/edit/delete, inline validation + API errors, backed by `/api/v1/workshops` (AUT-2405)
+- feat(shop-website): appointment scheduling page (/appointments) with booking form + list linked to workshop + customer selectors, backed by `/api/v1/appointments` (AUT-2407)
+- feat(shop-website): inventory + customer management page (/operations) with stock adjust + customer create/edit, backed by `/api/v1/inventory` and `/api/v1/customers` (AUT-2408)
+- feat(shop-website): shared API client (`src/lib/api.js`) + form validators (`src/lib/validation.js`) with unit tests (AUT-2405, AUT-2407, AUT-2408)
+- feat(shop-website): register new pages in Vite MPA config + Azure SWA role routes; document pages in shop-website README (AUT-2405, AUT-2407, AUT-2408)
+
+### Added (AUT-1825)
+- feat(frontend): household invite/accept UI, role-gated dashboard, alerts and export — household invite/accept UI (owner initiates, viewer sees), role-based views (owner full / viewer read-only), aggregate maintenance/fuel/cost dashboard, per-vehicle rego + service alerts display, privacy-safe export bundle UI, compile-time `HOUSEHOLDS_ENABLED` flag (default off)
+- feat(frontend): global active-vehicle provider + VehicleScope + VehicleSwitcher widget; selection persists across tabs/restarts (AUT-2244)
+
 ## [0.3.365] - 2026-12-26
 
 ### Fixed (AUT-2437)
@@ -82,6 +100,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 - fix(security): parameterize SQL in engineer search (AUT-1034)
 
 ## [0.3.352] - 2026-12-25
+
+### Added (AUT-2120)
+- feat(frontend): run dart+Playwright coverage and fill gaps (AUT-2120) — Flutter coverage 22.8% (2913/12789 lines); added gap tests for fuel price alerts, service reminders, share link view, OBD screen, dark mode, passkey register flow, OBD live WS; added network-intercepted Playwright E2E; added visual-baseline-refresh CI workflow.
+
+## [0.3.348] - 2026-12-25
 
 ### Fixed (AUT-2093)
 - fix(alembic): unify migration heads into single head `m3rge09` (merge aut402_repair_hints + aut908_db_indexes), resolve repair_hints FK violation on fresh DB by validating authored_by/reviewed_by against users (AUT-2093)
